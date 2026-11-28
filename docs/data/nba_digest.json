@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T16:53:31.757225+00:00",
+ "generated_at": "2026-11-28T21:21:13.312144+00:00",
  "matches": [
   {
    "id": "nba:2f2c60fafdc3fd106d71517a9de4f2b1",
@@ -7,8 +7,8 @@
    "label": "Orlando Magic @ Washington Wizards",
    "time": "2026-11-28T22:00:00+00:00",
    "verdict": "Écarté",
-   "line": "23:00 Orlando Magic @ Washington Wizards — écarté (blessure importante) : favori Orlando Magic 1.48",
-   "brief": "Match NBA : Orlando Magic (extérieur) contre Washington Wizards (domicile), le 28/11 à 23:00 (heure de Paris).\nCotes Unibet : Orlando Magic 1.48, Washington Wizards 2.15.\nAvis du bot : écarté — Blessure importante : 7 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Orlando Magic absente de KEY_PLAYERS) : Colin Castleton (Out), Kevin Porter Jr. (Out), Anthony Black (Day-To-Day), Jonathan Isaac (Out), Izaiyah Nelson (Out), Noah Penda (Out), Paolo Banchero (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "23:00 Orlando Magic @ Washington Wizards — écarté (blessure importante) : favori Orlando Magic 1.35",
+   "brief": "Match NBA : Orlando Magic (extérieur) contre Washington Wizards (domicile), le 28/11 à 23:00 (heure de Paris).\nCotes Unibet : Orlando Magic 1.35, Washington Wizards 2.50.\nAvis du bot : écarté — Blessure importante : 6 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Orlando Magic absente de KEY_PLAYERS) : Anthony Black (Out), Kevin Porter Jr. (Out), Jonathan Isaac (Out), Izaiyah Nelson (Out), Noah Penda (Out), Paolo Banchero (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:a05c295062d5e2b8e9fa633c2797880e",
@@ -16,8 +16,8 @@
    "label": "Brooklyn Nets @ Charlotte Hornets",
    "time": "2026-11-28T23:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Brooklyn Nets @ Charlotte Hornets — écarté (forme insuffisante) : favori Charlotte Hornets 1.32",
-   "brief": "Match NBA : Brooklyn Nets (extérieur) contre Charlotte Hornets (domicile), le 29/11 à 00:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 2.60, Charlotte Hornets 1.32.\nAvis du bot : écarté — Forme insuffisante : 1V-2D sur ses 3 derniers à domicile (2 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "00:00 Brooklyn Nets @ Charlotte Hornets — écarté (forme insuffisante) : favori Charlotte Hornets 1.30",
+   "brief": "Match NBA : Brooklyn Nets (extérieur) contre Charlotte Hornets (domicile), le 29/11 à 00:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 2.70, Charlotte Hornets 1.30.\nAvis du bot : écarté — Forme insuffisante : 1V-2D sur ses 3 derniers à domicile (2 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:1ef1f5b9c8c88c584772f64a0d9a9435",
@@ -25,8 +25,8 @@
    "label": "Indiana Pacers @ Chicago Bulls",
    "time": "2026-11-29T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Indiana Pacers @ Chicago Bulls — écarté (forme insuffisante) : favori Chicago Bulls 1.63",
-   "brief": "Match NBA : Indiana Pacers (extérieur) contre Chicago Bulls (domicile), le 29/11 à 02:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 1.90, Chicago Bulls 1.63.\nAvis du bot : écarté — Forme insuffisante : 1V-2D sur ses 3 derniers à domicile (2 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Indiana Pacers @ Chicago Bulls — écarté (la cote du favori monte) : favori Indiana Pacers 1.69",
+   "brief": "Match NBA : Indiana Pacers (extérieur) contre Chicago Bulls (domicile), le 29/11 à 02:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 1.69, Chicago Bulls 1.83.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Le favori a changé depuis la 1re observation (était à 1.90).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:638cefeed67cdd691e1686e024981563",
@@ -34,8 +34,8 @@
    "label": "Oklahoma City Thunder @ Milwaukee Bucks",
    "time": "2026-11-29T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Oklahoma City Thunder @ Milwaukee Bucks — écarté (cote trop basse) : favori Oklahoma City Thunder 1.13",
-   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Milwaukee Bucks (domicile), le 29/11 à 02:00 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 1.13, Milwaukee Bucks 3.95.\nAvis du bot : écarté — Cote trop basse : Favori à 1.13 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Oklahoma City Thunder @ Milwaukee Bucks — écarté (cote trop basse) : favori Oklahoma City Thunder 1.11",
+   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Milwaukee Bucks (domicile), le 29/11 à 02:00 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 1.11, Milwaukee Bucks 4.20.\nAvis du bot : écarté — Cote trop basse : Favori à 1.11 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:c4b53c6aebbd7b81fd821526ad9503e8",
@@ -43,8 +43,8 @@
    "label": "Philadelphia 76ers @ Houston Rockets",
    "time": "2026-11-29T01:30:00+00:00",
    "verdict": "Écarté",
-   "line": "02:30 Philadelphia 76ers @ Houston Rockets — écarté (cote trop basse) : favori Houston Rockets 1.16",
-   "brief": "Match NBA : Philadelphia 76ers (extérieur) contre Houston Rockets (domicile), le 29/11 à 02:30 (heure de Paris).\nCotes Unibet : Philadelphia 76ers 4.40, Houston Rockets 1.16.\nAvis du bot : écarté — Cote trop basse : Favori à 1.16 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:30 Philadelphia 76ers @ Houston Rockets — écarté (cote trop basse) : favori Houston Rockets 1.15",
+   "brief": "Match NBA : Philadelphia 76ers (extérieur) contre Houston Rockets (domicile), le 29/11 à 02:30 (heure de Paris).\nCotes Unibet : Philadelphia 76ers 4.55, Houston Rockets 1.15.\nAvis du bot : écarté — Cote trop basse : Favori à 1.15 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
