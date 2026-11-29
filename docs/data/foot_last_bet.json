@@ -1,25 +1,25 @@
 {
- "created_label": "dimanche 22/11 à 17:17",
+ "created_label": "samedi 28/11 à 17:53",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.5,
+   "total": 1.63,
    "legs": [
     {
-     "event_id": "9a214142c9b31ad8233dccad53f75d6d",
-     "pick": "Werder Bremen",
-     "opponent": "Hamburg SV",
-     "pick_id": "137",
-     "opp_id": "127",
-     "odds": 1.5,
-     "tournament": "Bundesliga",
-     "commence": "2026-11-22T16:30:00+00:00",
-     "time": "22/11 17:30",
-     "result": true
+     "event_id": "f45e9062c2f755b977c98d496c22697b",
+     "pick": "Liverpool",
+     "opponent": "Everton",
+     "pick_id": "364",
+     "opp_id": "368",
+     "odds": 1.63,
+     "tournament": "Premier League",
+     "commence": "2026-11-29T12:00:00+00:00",
+     "time": "29/11 13:00",
+     "result": false
     }
    ],
-   "status": "gagné"
+   "status": "perdu"
   }
  ]
 }

@@ -1,23 +1,23 @@
 {
- "created": "2026-11-28T16:53:40.557503+00:00",
- "created_label": "samedi 28/11 à 17:53",
+ "created": "2026-11-29T16:57:07.261227+00:00",
+ "created_label": "dimanche 29/11 à 17:57",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.63,
+   "total": 1.6,
    "stake": 15,
    "legs": [
     {
-     "event_id": "f45e9062c2f755b977c98d496c22697b",
-     "pick": "Liverpool",
-     "opponent": "Everton",
-     "pick_id": "364",
-     "opp_id": "368",
-     "odds": 1.63,
-     "tournament": "Premier League",
-     "commence": "2026-11-29T12:00:00+00:00",
-     "time": "29/11 13:00"
+     "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
+     "pick": "AC Milan",
+     "opponent": "Cagliari",
+     "pick_id": "103",
+     "opp_id": "2925",
+     "odds": 1.6,
+     "tournament": "Serie A",
+     "commence": "2026-11-30T19:45:00+00:00",
+     "time": "30/11 20:45"
     }
    ]
   }
