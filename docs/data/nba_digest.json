@@ -1,95 +1,68 @@
 {
- "generated_at": "2026-11-29T16:56:53.119087+00:00",
+ "generated_at": "2026-11-30T21:26:05.513617+00:00",
  "matches": [
   {
-   "id": "nba:4bd283b56c39833be76560b01ffa13a4",
+   "id": "nba:162f2ba4faa79fcb40684730850ad756",
    "sport": "nba",
-   "label": "Miami Heat @ Cleveland Cavaliers",
-   "time": "2026-11-29T20:30:00+00:00",
+   "label": "Washington Wizards @ Charlotte Hornets",
+   "time": "2026-12-01T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "21:30 Miami Heat @ Cleveland Cavaliers — écarté (trop de déplacements) : favori Miami Heat 1.71",
-   "brief": "Match NBA : Miami Heat (extérieur) contre Cleveland Cavaliers (domicile), le 29/11 à 21:30 (heure de Paris).\nCotes Unibet : Miami Heat 1.71, Cleveland Cavaliers 1.80.\nAvis du bot : écarté — Trop de déplacements : 3e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Washington Wizards @ Charlotte Hornets — écarté (forme insuffisante) : favori Charlotte Hornets 1.56",
+   "brief": "Match NBA : Washington Wizards (extérieur) contre Charlotte Hornets (domicile), le 01/12 à 01:00 (heure de Paris).\nCotes Unibet : Washington Wizards 2.15, Charlotte Hornets 1.56.\nAvis du bot : écarté — Forme insuffisante : 0V-3D sur ses 3 derniers à domicile (2 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:26e59e2a8b2f6c27e65521cc6c575071",
+   "id": "nba:de9f19b83a0f6edafafcecfa5b541362",
    "sport": "nba",
-   "label": "Los Angeles Lakers @ Memphis Grizzlies",
-   "time": "2026-11-29T21:00:00+00:00",
+   "label": "Denver Nuggets @ Detroit Pistons",
+   "time": "2026-12-01T00:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "01:00 Denver Nuggets @ Detroit Pistons — écarté (match piège) : favori Detroit Pistons 1.70",
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Detroit Pistons (domicile), le 01/12 à 01:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.95, Detroit Pistons 1.70.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre Grizzlies (contender) dans 48 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:c0731b6c03ea0b01b78ee4293d1f0b9c",
+   "sport": "nba",
+   "label": "Oklahoma City Thunder @ Brooklyn Nets",
+   "time": "2026-12-01T00:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "01:30 Oklahoma City Thunder @ Brooklyn Nets — écarté (forme insuffisante) : favori Oklahoma City Thunder 1.26",
+   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Brooklyn Nets (domicile), le 01/12 à 01:30 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 1.26, Brooklyn Nets 3.20.\nAvis du bot : écarté — Forme insuffisante : 0V-3D sur ses 3 derniers à l'extérieur (2 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:d9f21ab3a43255f67dd938ca8cb7fed9",
+   "sport": "nba",
+   "label": "Los Angeles Lakers @ Houston Rockets",
+   "time": "2026-12-01T00:30:00+00:00",
    "verdict": "À jouer",
-   "line": "22:00 Los Angeles Lakers @ Memphis Grizzlies — À JOUER : Los Angeles Lakers 1.43 (65% estimé)",
-   "brief": "Match NBA : Los Angeles Lakers (extérieur) contre Memphis Grizzlies (domicile), le 29/11 à 22:00 (heure de Paris).\nCotes Unibet : Los Angeles Lakers 1.43, Memphis Grizzlies 2.25.\nAvis du bot : à jouer — Los Angeles Lakers gagne, confiance prudente, chances estimées 65%, mise conseillée 15 €.\nAtouts : Solide à l'extérieur : 7V-2D cette saison ; Memphis Grizzlies diminué : 7 absents ou incertains ; Domine les face-à-face : 9-2 depuis 2023-24 ; Bien meilleur la saison passée : 53V-29D contre 25V-57D.\nPoints de vigilance : Cote Unibet en dessous du marché (70% implicite contre 65% estimé).\nForme récente (10 derniers matchs) : Los Angeles Lakers : 8V-2D, 1 défaite de suite, écart moyen +4.6 pts/match / Memphis Grizzlies : 8V-2D, 3 victoires de suite, écart moyen +11.2 pts/match\nFace-à-face depuis 2023-24 : Los Angeles Lakers 9V-2D contre Memphis Grizzlies / Derniers : 03/2025 V 134-127, 11/2025 V 117-112, 01/2026 V 128-121, 01/2026 V 120-114\nConfrontations cette saison : Première confrontation de la saison\nSaisons précédentes : Los Angeles Lakers : 2025-26 53V-29D · 2024-25 50V-32D · 2023-24 48V-35D / Memphis Grizzlies : 2025-26 25V-57D · 2024-25 48V-34D · 2023-24 27V-55D\nBilan de la saison : Los Angeles Lakers : 15V-4D (2e NBA) · à l'extérieur 7V-2D / Memphis Grizzlies : 15V-5D (5e NBA) · à domicile 5V-4D\nRepos et calendrier : Los Angeles Lakers : 2 jour(s) de repos / Memphis Grizzlies : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:30 Los Angeles Lakers @ Houston Rockets — À JOUER : Houston Rockets 1.41 (66% estimé)",
+   "brief": "Match NBA : Los Angeles Lakers (extérieur) contre Houston Rockets (domicile), le 01/12 à 01:30 (heure de Paris).\nCotes Unibet : Los Angeles Lakers 2.55, Houston Rockets 1.41.\nAvis du bot : à jouer — Houston Rockets gagne, confiance prudente, chances estimées 66%, mise conseillée 15 €.\nAtouts : Solide à domicile : 10V-1D cette saison ; Los Angeles Lakers joue en back-to-back, Houston Rockets est reposé.\nPoints de vigilance : Cote Unibet en dessous du marché (71% implicite contre 66% estimé) ; Perd souvent contre Los Angeles Lakers : 4-6 depuis 2023-24.\nForme récente (10 derniers matchs) : Houston Rockets : 8V-2D, 3 victoires de suite, écart moyen +10.2 pts/match / Los Angeles Lakers : 8V-2D, 1 victoire de suite, écart moyen +4.8 pts/match\nFace-à-face depuis 2023-24 : Houston Rockets 4V-6D contre Los Angeles Lakers / Derniers : 04/2025 D 109-140, 12/2025 V 119-96, 03/2026 D 92-100, 03/2026 D 116-124\nConfrontations cette saison : Première confrontation de la saison\nSaisons précédentes : Houston Rockets : 2025-26 52V-30D · 2024-25 52V-30D · 2023-24 41V-41D / Los Angeles Lakers : 2025-26 53V-29D · 2024-25 50V-32D · 2023-24 48V-35D\nBilan de la saison : Houston Rockets : 15V-5D (4e NBA) · à domicile 10V-1D / Los Angeles Lakers : 16V-4D (2e NBA) · à l'extérieur 8V-2D\nRepos et calendrier : Houston Rockets : 2 jour(s) de repos / Los Angeles Lakers : back-to-back (a joué la veille)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:ebe57bacdd38a77e9b672e58528b0fce",
+   "id": "nba:31e81e4a50181633553a1cc4f91472de",
    "sport": "nba",
-   "label": "Boston Celtics @ San Antonio Spurs",
-   "time": "2026-11-29T21:00:00+00:00",
-   "verdict": "Validé",
-   "line": "22:00 Boston Celtics @ San Antonio Spurs — validé : San Antonio Spurs 1.48 (61% estimé)",
-   "brief": "Match NBA : Boston Celtics (extérieur) contre San Antonio Spurs (domicile), le 29/11 à 22:00 (heure de Paris).\nCotes Unibet : Boston Celtics 2.40, San Antonio Spurs 1.48.\nAvis du bot : validé, non retenu — San Antonio Spurs gagne, confiance moyenne, chances estimées 61%, mise conseillée 25 €.\nAtouts : Nette différence de forme : 8V-2D contre 5V-5D ; Solide à domicile : 8V-3D cette saison.\nPoints de vigilance : Cote Unibet en dessous du marché (68% implicite contre 61% estimé) ; Perd souvent contre Boston Celtics : 2-4 depuis 2023-24.\nForme récente (10 derniers matchs) : San Antonio Spurs : 8V-2D, 1 victoire de suite, écart moyen +11.4 pts/match / Boston Celtics : 5V-5D, 1 défaite de suite, écart moyen +8.2 pts/match\nFace-à-face depuis 2023-24 : San Antonio Spurs 2V-4D contre Boston Celtics / Derniers : 02/2025 D 103-116, 03/2025 D 111-121, 01/2026 V 100-95, 03/2026 V 125-116\nConfrontations cette saison : Première confrontation de la saison\nSaisons précédentes : San Antonio Spurs : 2025-26 62V-21D · 2024-25 34V-48D · 2023-24 22V-60D / Boston Celtics : 2025-26 56V-26D · 2024-25 61V-21D · 2023-24 64V-18D\nBilan de la saison : San Antonio Spurs : 16V-4D (1e NBA) · à domicile 8V-3D / Boston Celtics : 12V-7D (11e NBA) · à l'extérieur 6V-5D\nRepos et calendrier : San Antonio Spurs : 2 jour(s) de repos / Boston Celtics : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:74d9e88c1fd92a4ac2080638ff6609f8",
-   "sport": "nba",
-   "label": "Phoenix Suns @ Utah Jazz",
-   "time": "2026-11-29T22:00:00+00:00",
-   "verdict": "Validé",
-   "line": "23:00 Phoenix Suns @ Utah Jazz — validé : Phoenix Suns 1.41 (64% estimé)",
-   "brief": "Match NBA : Phoenix Suns (extérieur) contre Utah Jazz (domicile), le 29/11 à 23:00 (heure de Paris).\nCotes Unibet : Phoenix Suns 1.41, Utah Jazz 2.30.\nAvis du bot : validé, non retenu — Phoenix Suns gagne, confiance prudente, chances estimées 64%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 6V-4D contre 2V-8D ; Utah Jazz diminué : 4 absents ou incertains ; A déjà battu Utah Jazz cette saison ; Domine les face-à-face : 11-1 depuis 2023-24.\nPoints de vigilance : Écart moyen de Phoenix Suns faible (+2.5 pts/match) : victoires souvent serrées ; Cote Unibet en dessous du marché (71% implicite contre 64% estimé).\nForme récente (10 derniers matchs) : Phoenix Suns : 6V-4D, 2 défaites de suite, écart moyen +2.5 pts/match / Utah Jazz : 2V-8D, 4 défaites de suite, écart moyen -3.9 pts/match\nFace-à-face depuis 2023-24 : Phoenix Suns 11V-1D contre Utah Jazz / Derniers : 10/2025 D 134-138, 11/2025 V 118-96, 03/2026 V 134-109, 11/2026 V 111-101\nConfrontations cette saison : victoire 111-101\nSaisons précédentes : Phoenix Suns : 2025-26 45V-37D · 2024-25 36V-46D · 2023-24 49V-33D / Utah Jazz : 2025-26 22V-60D · 2024-25 17V-65D · 2023-24 31V-51D\nBilan de la saison : Phoenix Suns : 9V-9D (17e NBA) · à l'extérieur 4V-4D / Utah Jazz : 3V-17D (28e NBA) · à domicile 1V-10D\nRepos et calendrier : Phoenix Suns : 2 jour(s) de repos / Utah Jazz : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:7410d74e93358cbc8124db3fb9af2e53",
-   "sport": "nba",
-   "label": "Orlando Magic @ Detroit Pistons",
-   "time": "2026-11-29T23:00:00+00:00",
+   "label": "Boston Celtics @ Dallas Mavericks",
+   "time": "2026-12-01T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Orlando Magic @ Detroit Pistons — écarté (blessure importante) : favori Detroit Pistons 1.46",
-   "brief": "Match NBA : Orlando Magic (extérieur) contre Detroit Pistons (domicile), le 30/11 à 00:00 (heure de Paris).\nCotes Unibet : Orlando Magic 2.45, Detroit Pistons 1.46.\nAvis du bot : écarté — Blessure importante : Franchise player Cade Cunningham : Out.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Boston Celtics @ Dallas Mavericks — écarté (fatigue) : favori Boston Celtics 1.65",
+   "brief": "Match NBA : Boston Celtics (extérieur) contre Dallas Mavericks (domicile), le 01/12 à 02:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.65, Dallas Mavericks 1.99.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Spurs).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:9e8c8437d6a8b9db51a082a9005f28a1",
+   "id": "nba:8d7d3f1801bfae92801ef12a01683623",
    "sport": "nba",
-   "label": "Atlanta Hawks @ New York Knicks",
-   "time": "2026-11-29T23:00:00+00:00",
+   "label": "San Antonio Spurs @ Milwaukee Bucks",
+   "time": "2026-12-01T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Atlanta Hawks @ New York Knicks — écarté (l'outsider est en forme) : favori New York Knicks 1.38",
-   "brief": "Match NBA : Atlanta Hawks (extérieur) contre New York Knicks (domicile), le 30/11 à 00:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 2.40, New York Knicks 1.38.\nAvis du bot : écarté — L'outsider est en forme : L'outsider est en meilleure forme : New York Knicks 7-3 vs Atlanta Hawks 8-2 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 San Antonio Spurs @ Milwaukee Bucks — écarté (cote trop basse) : favori San Antonio Spurs 1.22",
+   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Milwaukee Bucks (domicile), le 01/12 à 02:00 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.22, Milwaukee Bucks 3.40.\nAvis du bot : écarté — Cote trop basse : Favori à 1.22 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:f66a6f648547af78d03e6650d6d7ccc6",
+   "id": "nba:6f9f1ab05990653e8c9b6dc806d9ecae",
    "sport": "nba",
-   "label": "Denver Nuggets @ Toronto Raptors",
-   "time": "2026-11-29T23:00:00+00:00",
-   "verdict": "Validé",
-   "line": "00:00 Denver Nuggets @ Toronto Raptors — validé : Denver Nuggets 1.54 (57% estimé)",
-   "brief": "Match NBA : Denver Nuggets (extérieur) contre Toronto Raptors (domicile), le 30/11 à 00:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.54, Toronto Raptors 2.05.\nAvis du bot : validé, non retenu — Denver Nuggets gagne, confiance prudente, chances estimées 57%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 7V-3D contre 3V-7D ; Solide à l'extérieur : 7V-2D cette saison ; Toronto Raptors diminué : 5 absents ou incertains ; A déjà battu Toronto Raptors cette saison.\nPoints de vigilance : Écart moyen de Denver Nuggets faible (+1.6 pts/match) : victoires souvent serrées ; Cote Unibet en dessous du marché (65% implicite contre 57% estimé).\nForme récente (10 derniers matchs) : Denver Nuggets : 7V-3D, 1 victoire de suite, écart moyen +1.6 pts/match / Toronto Raptors : 3V-7D, 1 victoire de suite, écart moyen -1.3 pts/match\nFace-à-face depuis 2023-24 : Denver Nuggets 7V-0D contre Toronto Raptors / Derniers : 11/2024 V 121-119, 01/2026 V 106-103, 03/2026 V 121-115, 11/2026 V 128-109\nConfrontations cette saison : victoire 128-109\nSaisons précédentes : Denver Nuggets : 2025-26 54V-28D · 2024-25 50V-32D · 2023-24 57V-25D / Toronto Raptors : 2025-26 46V-36D · 2024-25 30V-52D · 2023-24 25V-57D\nBilan de la saison : Denver Nuggets : 11V-6D (10e NBA) · à l'extérieur 7V-2D / Toronto Raptors : 7V-11D (20e NBA) · à domicile 3V-7D\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:5aeadcadff3284becae4c7279bd252ec",
-   "sport": "nba",
-   "label": "New Orleans Pelicans @ Portland Trail Blazers",
-   "time": "2026-11-29T23:00:00+00:00",
+   "label": "New Orleans Pelicans @ Sacramento Kings",
+   "time": "2026-12-01T03:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 New Orleans Pelicans @ Portland Trail Blazers — écarté (cote trop basse) : favori Portland Trail Blazers 1.17",
-   "brief": "Match NBA : New Orleans Pelicans (extérieur) contre Portland Trail Blazers (domicile), le 30/11 à 00:00 (heure de Paris).\nCotes Unibet : New Orleans Pelicans 3.50, Portland Trail Blazers 1.17.\nAvis du bot : écarté — Cote trop basse : Favori à 1.17 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:077041bb6b66ea722682979bcf86f66e",
-   "sport": "nba",
-   "label": "LA Clippers @ Golden State Warriors",
-   "time": "2026-11-30T01:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "02:30 LA Clippers @ Golden State Warriors — écarté (blessure importante) : favori Golden State Warriors 1.54",
-   "brief": "Match NBA : LA Clippers (extérieur) contre Golden State Warriors (domicile), le 30/11 à 02:30 (heure de Paris).\nCotes Unibet : LA Clippers 2.05, Golden State Warriors 1.54.\nAvis du bot : écarté — Blessure importante : 5 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Golden State Warriors absente de KEY_PLAYERS) : Gui Santos (Day-To-Day), Stephen Curry (Out), Kristaps Porzingis (Out), Moses Moody (Out), Jimmy Butler III (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:99e180a053ac5458a110ad902fa0dd6e",
-   "sport": "nba",
-   "label": "Minnesota Timberwolves @ Sacramento Kings",
-   "time": "2026-11-30T02:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "03:00 Minnesota Timberwolves @ Sacramento Kings — écarté (cote trop basse) : favori Minnesota Timberwolves 1.21",
-   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre Sacramento Kings (domicile), le 30/11 à 03:00 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.21, Sacramento Kings 3.20.\nAvis du bot : écarté — Cote trop basse : Favori à 1.21 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:00 New Orleans Pelicans @ Sacramento Kings — écarté (fatigue) : favori New Orleans Pelicans 1.64",
+   "brief": "Match NBA : New Orleans Pelicans (extérieur) contre Sacramento Kings (domicile), le 01/12 à 04:00 (heure de Paris).\nCotes Unibet : New Orleans Pelicans 1.64, Sacramento Kings 2.00.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Blazers).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
