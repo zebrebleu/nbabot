@@ -1,23 +1,23 @@
 {
- "created": "2026-11-29T16:57:07.261227+00:00",
- "created_label": "dimanche 29/11 à 17:57",
+ "created": "2026-12-02T05:48:21.150623+00:00",
+ "created_label": "mercredi 02/12 à 06:48",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.6,
-   "stake": 15,
+   "total": 1.32,
+   "stake": 25,
    "legs": [
     {
-     "event_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
-     "pick": "AC Milan",
-     "opponent": "Cagliari",
-     "pick_id": "103",
-     "opp_id": "2925",
-     "odds": 1.6,
-     "tournament": "Serie A",
-     "commence": "2026-11-30T19:45:00+00:00",
-     "time": "30/11 20:45"
+     "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+     "pick": "Real Madrid",
+     "opponent": "Real Sociedad",
+     "pick_id": "86",
+     "opp_id": "89",
+     "odds": 1.32,
+     "tournament": "Liga",
+     "commence": "2026-12-02T18:00:00+00:00",
+     "time": "02/12 19:00"
     }
    ]
   }
