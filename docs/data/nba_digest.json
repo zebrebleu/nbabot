@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:24:46.839616+00:00",
+ "generated_at": "2026-12-02T15:46:00.229972+00:00",
  "matches": [
   {
    "id": "nba:3b94066b7b4f0aebb4edf86db90eedfe",
@@ -17,7 +17,7 @@
    "time": "2026-12-03T00:00:00+00:00",
    "verdict": "Écarté",
    "line": "01:00 Denver Nuggets @ Philadelphia 76ers — écarté (trop de déplacements) : favori Denver Nuggets 1.39",
-   "brief": "Match NBA : Denver Nuggets (extérieur) contre Philadelphia 76ers (domicile), le 03/12 à 01:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.39, Philadelphia 76ers 2.75.\nAvis du bot : écarté — Trop de déplacements : 4e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Philadelphia 76ers (domicile), le 03/12 à 01:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.39, Philadelphia 76ers 2.80.\nAvis du bot : écarté — Trop de déplacements : 4e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:5facc89070f97fbf6de9a946d1560265",
@@ -34,8 +34,8 @@
    "label": "Orlando Magic @ Dallas Mavericks",
    "time": "2026-12-03T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Orlando Magic @ Dallas Mavericks — écarté (l'outsider est en forme) : favori Dallas Mavericks 1.73",
-   "brief": "Match NBA : Orlando Magic (extérieur) contre Dallas Mavericks (domicile), le 03/12 à 02:00 (heure de Paris).\nCotes Unibet : Orlando Magic 1.88, Dallas Mavericks 1.73.\nAvis du bot : écarté — L'outsider est en forme : L'outsider est en meilleure forme : Dallas Mavericks 6-4 vs Orlando Magic 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Orlando Magic @ Dallas Mavericks — écarté (l'outsider est en forme) : favori Dallas Mavericks 1.71",
+   "brief": "Match NBA : Orlando Magic (extérieur) contre Dallas Mavericks (domicile), le 03/12 à 02:00 (heure de Paris).\nCotes Unibet : Orlando Magic 1.90, Dallas Mavericks 1.71.\nAvis du bot : écarté — L'outsider est en forme : L'outsider est en meilleure forme : Dallas Mavericks 6-4 vs Orlando Magic 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:4e780cd917acc3de4a557ee4e415de25",
@@ -61,8 +61,8 @@
    "label": "Brooklyn Nets @ Oklahoma City Thunder",
    "time": "2026-12-03T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Brooklyn Nets @ Oklahoma City Thunder — écarté (cote trop basse) : favori Oklahoma City Thunder 1.12",
-   "brief": "Match NBA : Brooklyn Nets (extérieur) contre Oklahoma City Thunder (domicile), le 03/12 à 02:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 4.55, Oklahoma City Thunder 1.12.\nAvis du bot : écarté — Cote trop basse : Favori à 1.12 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Brooklyn Nets @ Oklahoma City Thunder — écarté (cote trop basse) : favori Oklahoma City Thunder 1.14",
+   "brief": "Match NBA : Brooklyn Nets (extérieur) contre Oklahoma City Thunder (domicile), le 03/12 à 02:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 4.35, Oklahoma City Thunder 1.14.\nAvis du bot : écarté — Cote trop basse : Favori à 1.14 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:d89cd439ff435e1db83d44923cf86a8b",
@@ -70,8 +70,8 @@
    "label": "Indiana Pacers @ Atlanta Hawks",
    "time": "2026-12-03T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Indiana Pacers @ Atlanta Hawks — écarté (match piège) : favori Atlanta Hawks 1.36",
-   "brief": "Match NBA : Indiana Pacers (extérieur) contre Atlanta Hawks (domicile), le 03/12 à 02:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 2.65, Atlanta Hawks 1.36.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre 76Ers (contender) dans 47 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Indiana Pacers @ Atlanta Hawks — écarté (match piège) : favori Atlanta Hawks 1.38",
+   "brief": "Match NBA : Indiana Pacers (extérieur) contre Atlanta Hawks (domicile), le 03/12 à 02:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 2.60, Atlanta Hawks 1.38.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre 76Ers (contender) dans 47 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:f25c768a00d5a173b1e5e22a7176427c",
@@ -97,8 +97,8 @@
    "label": "Minnesota Timberwolves @ LA Clippers",
    "time": "2026-12-03T03:30:00+00:00",
    "verdict": "Écarté",
-   "line": "04:30 Minnesota Timberwolves @ LA Clippers — écarté (fatigue) : favori Minnesota Timberwolves 1.42",
-   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre LA Clippers (domicile), le 03/12 à 04:30 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.42, LA Clippers 2.40.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Blazers).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:30 Minnesota Timberwolves @ LA Clippers — écarté (fatigue) : favori Minnesota Timberwolves 1.45",
+   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre LA Clippers (domicile), le 03/12 à 04:30 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.45, LA Clippers 2.40.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Blazers).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
