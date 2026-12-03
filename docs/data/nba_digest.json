@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:05:09.001245+00:00",
+ "generated_at": "2026-12-03T18:45:51.556001+00:00",
  "matches": [
   {
    "id": "nba:8710b631f69438db26a552b01d05929e",
@@ -7,8 +7,8 @@
    "label": "Washington Wizards @ Miami Heat",
    "time": "2026-12-04T00:30:00+00:00",
    "verdict": "Écarté",
-   "line": "01:30 Washington Wizards @ Miami Heat — écarté (cote trop basse) : favori Miami Heat 1.19",
-   "brief": "Match NBA : Washington Wizards (extérieur) contre Miami Heat (domicile), le 04/12 à 01:30 (heure de Paris).\nCotes Unibet : Washington Wizards 4.20, Miami Heat 1.19.\nAvis du bot : écarté — Cote trop basse : Favori à 1.19 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:30 Washington Wizards @ Miami Heat — écarté (cote trop basse) : favori Miami Heat 1.18",
+   "brief": "Match NBA : Washington Wizards (extérieur) contre Miami Heat (domicile), le 04/12 à 01:30 (heure de Paris).\nCotes Unibet : Washington Wizards 4.25, Miami Heat 1.18.\nAvis du bot : écarté — Cote trop basse : Favori à 1.18 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:3501807d08043d51846c1b0560635af4",
@@ -16,8 +16,8 @@
    "label": "Cleveland Cavaliers @ Chicago Bulls",
    "time": "2026-12-04T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Cleveland Cavaliers @ Chicago Bulls — écarté (forme insuffisante) : favori Cleveland Cavaliers 1.54",
-   "brief": "Match NBA : Cleveland Cavaliers (extérieur) contre Chicago Bulls (domicile), le 04/12 à 02:00 (heure de Paris).\nCotes Unibet : Cleveland Cavaliers 1.54, Chicago Bulls 2.15.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Cleveland Cavaliers @ Chicago Bulls — écarté (forme insuffisante) : favori Cleveland Cavaliers 1.50",
+   "brief": "Match NBA : Cleveland Cavaliers (extérieur) contre Chicago Bulls (domicile), le 04/12 à 02:00 (heure de Paris).\nCotes Unibet : Cleveland Cavaliers 1.50, Chicago Bulls 2.25.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:c2d0bca6e7481862bbe33b6af92850ed",
@@ -26,7 +26,7 @@
    "time": "2026-12-04T03:00:00+00:00",
    "verdict": "Écarté",
    "line": "04:00 Utah Jazz @ Portland Trail Blazers — écarté (cote trop basse) : favori Portland Trail Blazers 1.20",
-   "brief": "Match NBA : Utah Jazz (extérieur) contre Portland Trail Blazers (domicile), le 04/12 à 04:00 (heure de Paris).\nCotes Unibet : Utah Jazz 3.60, Portland Trail Blazers 1.20.\nAvis du bot : écarté — Cote trop basse : Favori à 1.20 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Utah Jazz (extérieur) contre Portland Trail Blazers (domicile), le 04/12 à 04:00 (heure de Paris).\nCotes Unibet : Utah Jazz 3.65, Portland Trail Blazers 1.20.\nAvis du bot : écarté — Cote trop basse : Favori à 1.20 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
