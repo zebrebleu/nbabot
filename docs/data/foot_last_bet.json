@@ -1,25 +1,25 @@
 {
- "created_label": "samedi 28/11 à 17:53",
+ "created_label": "mercredi 02/12 à 06:48",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.63,
+   "total": 1.32,
    "legs": [
     {
-     "event_id": "f45e9062c2f755b977c98d496c22697b",
-     "pick": "Liverpool",
-     "opponent": "Everton",
-     "pick_id": "364",
-     "opp_id": "368",
-     "odds": 1.63,
-     "tournament": "Premier League",
-     "commence": "2026-11-29T12:00:00+00:00",
-     "time": "29/11 13:00",
-     "result": false
+     "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
+     "pick": "Real Madrid",
+     "opponent": "Real Sociedad",
+     "pick_id": "86",
+     "opp_id": "89",
+     "odds": 1.32,
+     "tournament": "Liga",
+     "commence": "2026-12-02T18:00:00+00:00",
+     "time": "02/12 19:00",
+     "result": true
     }
    ],
-   "status": "perdu"
+   "status": "gagné"
   }
  ]
 }

@@ -1,23 +1,23 @@
 {
- "created": "2026-12-02T05:48:21.150623+00:00",
- "created_label": "mercredi 02/12 à 06:48",
+ "created": "2026-12-03T10:16:00.894322+00:00",
+ "created_label": "jeudi 03/12 à 11:16",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.32,
+   "total": 1.38,
    "stake": 25,
    "legs": [
     {
-     "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-     "pick": "Real Madrid",
-     "opponent": "Real Sociedad",
-     "pick_id": "86",
-     "opp_id": "89",
-     "odds": 1.32,
-     "tournament": "Liga",
-     "commence": "2026-12-02T18:00:00+00:00",
-     "time": "02/12 19:00"
+     "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+     "pick": "Paris Saint-Germain",
+     "opponent": "Toulouse",
+     "pick_id": "160",
+     "opp_id": "179",
+     "odds": 1.38,
+     "tournament": "Ligue 1",
+     "commence": "2026-12-04T19:45:00+00:00",
+     "time": "04/12 20:45"
     }
    ]
   }
