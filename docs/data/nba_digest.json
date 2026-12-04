@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:00:20.748235+00:00",
+ "generated_at": "2026-12-04T21:39:14.148406+00:00",
  "matches": [
   {
    "id": "nba:9a5909940102f54ed4492ad19236373b",
@@ -7,8 +7,8 @@
    "label": "Philadelphia 76ers @ Atlanta Hawks",
    "time": "2026-12-05T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Philadelphia 76ers @ Atlanta Hawks — écarté (blessure importante) : favori Philadelphia 76ers 1.68",
-   "brief": "Match NBA : Philadelphia 76ers (extérieur) contre Atlanta Hawks (domicile), le 05/12 à 01:00 (heure de Paris).\nCotes Unibet : Philadelphia 76ers 1.68, Atlanta Hawks 1.94.\nAvis du bot : écarté — Blessure importante : 3 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Philadelphia 76ers absente de KEY_PLAYERS) : Dean Wade (Out), Jaylen Brown (Out), Ariel Hukporti (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Philadelphia 76ers @ Atlanta Hawks — écarté (la cote du favori monte) : favori Philadelphia 76ers 1.79",
+   "brief": "Match NBA : Philadelphia 76ers (extérieur) contre Atlanta Hawks (domicile), le 05/12 à 01:00 (heure de Paris).\nCotes Unibet : Philadelphia 76ers 1.79, Atlanta Hawks 1.82.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.68 → 1.79 (+6.5%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:efc7c7c4a8de1f77ebb8ecd5d7282038",
@@ -16,8 +16,8 @@
    "label": "San Antonio Spurs @ Dallas Mavericks",
    "time": "2026-12-05T02:30:00+00:00",
    "verdict": "À jouer",
-   "line": "03:30 San Antonio Spurs @ Dallas Mavericks — À JOUER : San Antonio Spurs 1.27 (73% estimé)",
-   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Dallas Mavericks (domicile), le 05/12 à 03:30 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.27, Dallas Mavericks 3.20.\nAvis du bot : à jouer — San Antonio Spurs gagne, confiance prudente, chances estimées 73%, mise conseillée 15 €.\nAtouts : Écart de niveau marqué : +7.0 pts/match contre -6.1 pts/match ; Solide à l'extérieur : 8V-2D cette saison ; Dallas Mavericks diminué : 6 absents ou incertains ; A déjà battu Dallas Mavericks cette saison.\nPoints de vigilance : Cote Unibet en dessous du marché (79% implicite contre 73% estimé).\nForme récente (10 derniers matchs) : San Antonio Spurs : 7V-3D, 1 victoire de suite, écart moyen +7.0 pts/match / Dallas Mavericks : 5V-5D, 2 défaites de suite, écart moyen -6.1 pts/match\nFace-à-face depuis 2023-24 : San Antonio Spurs 7V-7D contre Dallas Mavericks / Derniers : 02/2026 V 138-125, 04/2026 V 139-120, 10/2026 V 122-106, 11/2026 V 112-111\nConfrontations cette saison : victoire 122-106, victoire 112-111\nSaisons précédentes : San Antonio Spurs : 2025-26 62V-21D · 2024-25 34V-48D · 2023-24 22V-60D / Dallas Mavericks : 2025-26 26V-56D · 2024-25 39V-43D · 2023-24 50V-32D\nBilan de la saison : San Antonio Spurs : 18V-5D (2e NBA) · à l'extérieur 8V-2D / Dallas Mavericks : 12V-9D (12e NBA) · à domicile 7V-4D\nRepos et calendrier : San Antonio Spurs : 2 jour(s) de repos / Dallas Mavericks : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:30 San Antonio Spurs @ Dallas Mavericks — À JOUER : San Antonio Spurs 1.27 (74% estimé)",
+   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Dallas Mavericks (domicile), le 05/12 à 03:30 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.27, Dallas Mavericks 3.20.\nAvis du bot : à jouer — San Antonio Spurs gagne, confiance prudente, chances estimées 74%, mise conseillée 15 €.\nAtouts : Écart de niveau marqué : +7.0 pts/match contre -6.1 pts/match ; Solide à l'extérieur : 8V-2D cette saison ; Dallas Mavericks diminué : 6 absents ou incertains ; A déjà battu Dallas Mavericks cette saison.\nPoints de vigilance : Cote Unibet en dessous du marché (79% implicite contre 74% estimé).\nForme récente (10 derniers matchs) : San Antonio Spurs : 7V-3D, 1 victoire de suite, écart moyen +7.0 pts/match / Dallas Mavericks : 5V-5D, 2 défaites de suite, écart moyen -6.1 pts/match\nFace-à-face depuis 2023-24 : San Antonio Spurs 7V-7D contre Dallas Mavericks / Derniers : 02/2026 V 138-125, 04/2026 V 139-120, 10/2026 V 122-106, 11/2026 V 112-111\nConfrontations cette saison : victoire 122-106, victoire 112-111\nSaisons précédentes : San Antonio Spurs : 2025-26 62V-21D · 2024-25 34V-48D · 2023-24 22V-60D / Dallas Mavericks : 2025-26 26V-56D · 2024-25 39V-43D · 2023-24 50V-32D\nBilan de la saison : San Antonio Spurs : 18V-5D (2e NBA) · à l'extérieur 8V-2D / Dallas Mavericks : 12V-9D (12e NBA) · à domicile 7V-4D\nRepos et calendrier : San Antonio Spurs : 2 jour(s) de repos / Dallas Mavericks : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
