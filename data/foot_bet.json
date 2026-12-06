@@ -1,53 +1,23 @@
 {
- "created": "2026-12-04T17:00:29.369099+00:00",
- "created_label": "vendredi 04/12 à 18:00",
+ "created": "2026-12-06T17:10:19.952557+00:00",
+ "created_label": "dimanche 06/12 à 18:10",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.33,
+   "total": 1.37,
    "stake": 25,
    "legs": [
     {
-     "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
-     "pick": "Paris Saint-Germain",
-     "opponent": "Toulouse",
-     "pick_id": "160",
-     "opp_id": "179",
-     "odds": 1.33,
-     "tournament": "Ligue 1",
-     "commence": "2026-12-04T19:45:00+00:00",
-     "time": "04/12 20:45"
-    }
-   ]
-  },
-  {
-   "option": "Option 2 · Combiné",
-   "kind": "Combiné de 2 matchs",
-   "total": 1.86,
-   "stake": 25,
-   "legs": [
-    {
-     "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
-     "pick": "Paris Saint-Germain",
-     "opponent": "Toulouse",
-     "pick_id": "160",
-     "opp_id": "179",
-     "odds": 1.33,
-     "tournament": "Ligue 1",
-     "commence": "2026-12-04T19:45:00+00:00",
-     "time": "04/12 20:45"
-    },
-    {
-     "event_id": "11e1b8546651036ec5c70eb8e91bb622",
-     "pick": "Internazionale",
-     "opponent": "Frosinone",
-     "pick_id": "110",
-     "opp_id": "4057",
-     "odds": 1.4,
-     "tournament": "Serie A",
-     "commence": "2026-12-05T17:00:00+00:00",
-     "time": "05/12 18:00"
+     "event_id": "dce7c3c907eb304c1884dc9f87ecda2f",
+     "pick": "Sevilla",
+     "opponent": "Málaga",
+     "pick_id": "243",
+     "opp_id": "99",
+     "odds": 1.37,
+     "tournament": "Liga",
+     "commence": "2026-12-07T20:00:00+00:00",
+     "time": "07/12 21:00"
     }
    ]
   }

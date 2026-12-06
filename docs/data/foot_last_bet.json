@@ -1,25 +1,57 @@
 {
- "created_label": "mercredi 02/12 à 06:48",
+ "created_label": "vendredi 04/12 à 18:00",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.32,
+   "total": 1.33,
    "legs": [
     {
-     "event_id": "dc10f5ff4125d724e0fbfe7efe6d86aa",
-     "pick": "Real Madrid",
-     "opponent": "Real Sociedad",
-     "pick_id": "86",
-     "opp_id": "89",
-     "odds": 1.32,
-     "tournament": "Liga",
-     "commence": "2026-12-02T18:00:00+00:00",
-     "time": "02/12 19:00",
+     "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+     "pick": "Paris Saint-Germain",
+     "opponent": "Toulouse",
+     "pick_id": "160",
+     "opp_id": "179",
+     "odds": 1.33,
+     "tournament": "Ligue 1",
+     "commence": "2026-12-04T19:45:00+00:00",
+     "time": "04/12 20:45",
      "result": true
     }
    ],
    "status": "gagné"
+  },
+  {
+   "option": "Option 2 · Combiné",
+   "kind": "Combiné de 2 matchs",
+   "total": 1.86,
+   "legs": [
+    {
+     "event_id": "2d7a5b011f0c4376e6b5ecf66eb23c38",
+     "pick": "Paris Saint-Germain",
+     "opponent": "Toulouse",
+     "pick_id": "160",
+     "opp_id": "179",
+     "odds": 1.33,
+     "tournament": "Ligue 1",
+     "commence": "2026-12-04T19:45:00+00:00",
+     "time": "04/12 20:45",
+     "result": true
+    },
+    {
+     "event_id": "11e1b8546651036ec5c70eb8e91bb622",
+     "pick": "Internazionale",
+     "opponent": "Frosinone",
+     "pick_id": "110",
+     "opp_id": "4057",
+     "odds": 1.4,
+     "tournament": "Serie A",
+     "commence": "2026-12-05T17:00:00+00:00",
+     "time": "05/12 18:00",
+     "result": false
+    }
+   ],
+   "status": "perdu"
   }
  ]
 }
