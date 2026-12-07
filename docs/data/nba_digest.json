@@ -1,68 +1,41 @@
 {
- "generated_at": "2026-12-06T17:10:08.408641+00:00",
+ "generated_at": "2026-12-07T21:54:13.535104+00:00",
  "matches": [
   {
-   "id": "nba:028e5ee425462599c489905e1781f155",
+   "id": "nba:940d19d7badf9ce2d7ed05d9a8554024",
    "sport": "nba",
-   "label": "Phoenix Suns @ Houston Rockets",
-   "time": "2026-12-06T20:30:00+00:00",
+   "label": "Miami Heat @ Indiana Pacers",
+   "time": "2026-12-08T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "21:30 Phoenix Suns @ Houston Rockets — écarté (cote trop basse) : favori Houston Rockets 1.19",
-   "brief": "Match NBA : Phoenix Suns (extérieur) contre Houston Rockets (domicile), le 06/12 à 21:30 (heure de Paris).\nCotes Unibet : Phoenix Suns 3.75, Houston Rockets 1.19.\nAvis du bot : écarté — Cote trop basse : Favori à 1.19 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Miami Heat @ Indiana Pacers — écarté (l'outsider est en forme) : favori Indiana Pacers 1.69",
+   "brief": "Match NBA : Miami Heat (extérieur) contre Indiana Pacers (domicile), le 08/12 à 01:00 (heure de Paris).\nCotes Unibet : Miami Heat 2.05, Indiana Pacers 1.69.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Indiana Pacers 4-6 vs Miami Heat 9-1 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:98ce6561f79a35dda6053e2004aa78fc",
+   "id": "nba:59ebce97464775b69a51777d9647b2e8",
    "sport": "nba",
-   "label": "Milwaukee Bucks @ Utah Jazz",
-   "time": "2026-12-06T22:00:00+00:00",
+   "label": "Charlotte Hornets @ Toronto Raptors",
+   "time": "2026-12-08T00:30:00+00:00",
    "verdict": "Écarté",
-   "line": "23:00 Milwaukee Bucks @ Utah Jazz — écarté (forme insuffisante) : favori Utah Jazz 1.56",
-   "brief": "Match NBA : Milwaukee Bucks (extérieur) contre Utah Jazz (domicile), le 06/12 à 23:00 (heure de Paris).\nCotes Unibet : Milwaukee Bucks 2.10, Utah Jazz 1.56.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:30 Charlotte Hornets @ Toronto Raptors — écarté (forme insuffisante) : favori Toronto Raptors 1.34",
+   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Toronto Raptors (domicile), le 08/12 à 01:30 (heure de Paris).\nCotes Unibet : Charlotte Hornets 2.75, Toronto Raptors 1.34.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:a0f9e8fe2bf16915a30b5f5033b2a519",
+   "id": "nba:47d21aa0e127c074ea66dd811163731b",
    "sport": "nba",
-   "label": "Orlando Magic @ Cleveland Cavaliers",
-   "time": "2026-12-06T23:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "00:00 Orlando Magic @ Cleveland Cavaliers — écarté (forme insuffisante) : favori Cleveland Cavaliers 1.78",
-   "brief": "Match NBA : Orlando Magic (extérieur) contre Cleveland Cavaliers (domicile), le 07/12 à 00:00 (heure de Paris).\nCotes Unibet : Orlando Magic 1.83, Cleveland Cavaliers 1.78.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "label": "Brooklyn Nets @ Chicago Bulls",
+   "time": "2026-12-08T01:00:00+00:00",
+   "verdict": "À jouer",
+   "line": "02:00 Brooklyn Nets @ Chicago Bulls — À JOUER : Chicago Bulls 1.55 (57% estimé)",
+   "brief": "Match NBA : Brooklyn Nets (extérieur) contre Chicago Bulls (domicile), le 08/12 à 02:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 2.15, Chicago Bulls 1.55.\nAvis du bot : à jouer — Chicago Bulls gagne, confiance prudente, chances estimées 57%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 6V-4D contre 3V-7D ; Écart de niveau marqué : +3.1 pts/match contre -10.4 pts/match ; Brooklyn Nets diminué : 2 absents ou incertains ; A déjà battu Brooklyn Nets cette saison.\nPoints de vigilance : Brooklyn Nets a eu plus de repos (5 jour(s) de repos contre 4 jour(s) de repos) ; Cote Unibet en dessous du marché (65% implicite contre 57% estimé) ; Perd souvent contre Brooklyn Nets : 4-7 depuis 2023-24.\nForme récente (10 derniers matchs) : Chicago Bulls : 6V-4D, 1 défaite de suite, écart moyen +3.1 pts/match / Brooklyn Nets : 3V-7D, 1 victoire de suite, écart moyen -10.4 pts/match\nFace-à-face depuis 2023-24 : Chicago Bulls 4V-7D contre Brooklyn Nets / Derniers : 01/2026 D 109-112, 01/2026 V 124-102, 02/2026 D 115-123, 11/2026 V 137-107\nConfrontations cette saison : victoire 137-107\nSaisons précédentes : Chicago Bulls : 2025-26 31V-51D · 2024-25 39V-43D · 2023-24 39V-43D / Brooklyn Nets : 2025-26 20V-62D · 2024-25 26V-56D · 2023-24 32V-50D\nBilan de la saison : Chicago Bulls : 8V-13D (21e NBA) · à domicile 4V-7D / Brooklyn Nets : 6V-15D (25e NBA) · à l'extérieur 5V-8D\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:882987ed4060bb57d0b0e2304d93d5fd",
+   "id": "nba:a7a7abf6dcc5b365e26e34e4205f08db",
    "sport": "nba",
-   "label": "Washington Wizards @ New York Knicks",
-   "time": "2026-12-06T23:00:00+00:00",
+   "label": "Golden State Warriors @ New Orleans Pelicans",
+   "time": "2026-12-08T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Washington Wizards @ New York Knicks — écarté (cote trop basse) : favori New York Knicks 1.19",
-   "brief": "Match NBA : Washington Wizards (extérieur) contre New York Knicks (domicile), le 07/12 à 00:00 (heure de Paris).\nCotes Unibet : Washington Wizards 3.75, New York Knicks 1.19.\nAvis du bot : écarté — Cote trop basse : Favori à 1.19 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:2f5dbee524f4b57f556d1f8f755f9fb5",
-   "sport": "nba",
-   "label": "LA Clippers @ Minnesota Timberwolves",
-   "time": "2026-12-07T00:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "01:00 LA Clippers @ Minnesota Timberwolves — écarté (cote trop basse) : favori Minnesota Timberwolves 1.23",
-   "brief": "Match NBA : LA Clippers (extérieur) contre Minnesota Timberwolves (domicile), le 07/12 à 01:00 (heure de Paris).\nCotes Unibet : LA Clippers 3.35, Minnesota Timberwolves 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:4e4abcf8e47129e452d8e536f709a7bb",
-   "sport": "nba",
-   "label": "Los Angeles Lakers @ Oklahoma City Thunder",
-   "time": "2026-12-07T00:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "01:00 Los Angeles Lakers @ Oklahoma City Thunder — écarté (forme insuffisante) : favori Oklahoma City Thunder 1.76",
-   "brief": "Match NBA : Los Angeles Lakers (extérieur) contre Oklahoma City Thunder (domicile), le 07/12 à 01:00 (heure de Paris).\nCotes Unibet : Los Angeles Lakers 1.88, Oklahoma City Thunder 1.76.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:c7bd9abc529347daa96b4268f0fa8c77",
-   "sport": "nba",
-   "label": "Sacramento Kings @ Denver Nuggets",
-   "time": "2026-12-07T02:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "03:00 Sacramento Kings @ Denver Nuggets — écarté (cote trop basse) : favori Denver Nuggets 1.09",
-   "brief": "Match NBA : Sacramento Kings (extérieur) contre Denver Nuggets (domicile), le 07/12 à 03:00 (heure de Paris).\nCotes Unibet : Sacramento Kings 5.30, Denver Nuggets 1.09.\nAvis du bot : écarté — Cote trop basse : Favori à 1.09 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Golden State Warriors @ New Orleans Pelicans — écarté (forme insuffisante) : favori Golden State Warriors 1.57",
+   "brief": "Match NBA : Golden State Warriors (extérieur) contre New Orleans Pelicans (domicile), le 08/12 à 02:00 (heure de Paris).\nCotes Unibet : Golden State Warriors 1.57, New Orleans Pelicans 2.10.\nAvis du bot : écarté — Forme insuffisante : 0V-5D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
