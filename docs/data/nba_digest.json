@@ -1,41 +1,23 @@
 {
- "generated_at": "2026-12-07T21:54:13.535104+00:00",
+ "generated_at": "2026-12-08T03:11:32.055410+00:00",
  "matches": [
   {
-   "id": "nba:940d19d7badf9ce2d7ed05d9a8554024",
+   "id": "nba:d227a4aed470de9d15141e0e5fd3191e",
    "sport": "nba",
-   "label": "Miami Heat @ Indiana Pacers",
-   "time": "2026-12-08T00:00:00+00:00",
+   "label": "Boston Celtics @ Atlanta Hawks",
+   "time": "2026-12-09T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Miami Heat @ Indiana Pacers — écarté (l'outsider est en forme) : favori Indiana Pacers 1.69",
-   "brief": "Match NBA : Miami Heat (extérieur) contre Indiana Pacers (domicile), le 08/12 à 01:00 (heure de Paris).\nCotes Unibet : Miami Heat 2.05, Indiana Pacers 1.69.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Indiana Pacers 4-6 vs Miami Heat 9-1 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Boston Celtics @ Atlanta Hawks — écarté (l'outsider est en forme) : favori Boston Celtics 1.43",
+   "brief": "Match NBA : Boston Celtics (extérieur) contre Atlanta Hawks (domicile), le 09/12 à 01:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.43, Atlanta Hawks 2.40.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Boston Celtics 4-6 vs Atlanta Hawks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:59ebce97464775b69a51777d9647b2e8",
+   "id": "nba:c3b57d1696c9a70238a581ec77f73205",
    "sport": "nba",
-   "label": "Charlotte Hornets @ Toronto Raptors",
-   "time": "2026-12-08T00:30:00+00:00",
+   "label": "San Antonio Spurs @ Memphis Grizzlies",
+   "time": "2026-12-09T02:30:00+00:00",
    "verdict": "Écarté",
-   "line": "01:30 Charlotte Hornets @ Toronto Raptors — écarté (forme insuffisante) : favori Toronto Raptors 1.34",
-   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Toronto Raptors (domicile), le 08/12 à 01:30 (heure de Paris).\nCotes Unibet : Charlotte Hornets 2.75, Toronto Raptors 1.34.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:47d21aa0e127c074ea66dd811163731b",
-   "sport": "nba",
-   "label": "Brooklyn Nets @ Chicago Bulls",
-   "time": "2026-12-08T01:00:00+00:00",
-   "verdict": "À jouer",
-   "line": "02:00 Brooklyn Nets @ Chicago Bulls — À JOUER : Chicago Bulls 1.55 (57% estimé)",
-   "brief": "Match NBA : Brooklyn Nets (extérieur) contre Chicago Bulls (domicile), le 08/12 à 02:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 2.15, Chicago Bulls 1.55.\nAvis du bot : à jouer — Chicago Bulls gagne, confiance prudente, chances estimées 57%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 6V-4D contre 3V-7D ; Écart de niveau marqué : +3.1 pts/match contre -10.4 pts/match ; Brooklyn Nets diminué : 2 absents ou incertains ; A déjà battu Brooklyn Nets cette saison.\nPoints de vigilance : Brooklyn Nets a eu plus de repos (5 jour(s) de repos contre 4 jour(s) de repos) ; Cote Unibet en dessous du marché (65% implicite contre 57% estimé) ; Perd souvent contre Brooklyn Nets : 4-7 depuis 2023-24.\nForme récente (10 derniers matchs) : Chicago Bulls : 6V-4D, 1 défaite de suite, écart moyen +3.1 pts/match / Brooklyn Nets : 3V-7D, 1 victoire de suite, écart moyen -10.4 pts/match\nFace-à-face depuis 2023-24 : Chicago Bulls 4V-7D contre Brooklyn Nets / Derniers : 01/2026 D 109-112, 01/2026 V 124-102, 02/2026 D 115-123, 11/2026 V 137-107\nConfrontations cette saison : victoire 137-107\nSaisons précédentes : Chicago Bulls : 2025-26 31V-51D · 2024-25 39V-43D · 2023-24 39V-43D / Brooklyn Nets : 2025-26 20V-62D · 2024-25 26V-56D · 2023-24 32V-50D\nBilan de la saison : Chicago Bulls : 8V-13D (21e NBA) · à domicile 4V-7D / Brooklyn Nets : 6V-15D (25e NBA) · à l'extérieur 5V-8D\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "nba:a7a7abf6dcc5b365e26e34e4205f08db",
-   "sport": "nba",
-   "label": "Golden State Warriors @ New Orleans Pelicans",
-   "time": "2026-12-08T01:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "02:00 Golden State Warriors @ New Orleans Pelicans — écarté (forme insuffisante) : favori Golden State Warriors 1.57",
-   "brief": "Match NBA : Golden State Warriors (extérieur) contre New Orleans Pelicans (domicile), le 08/12 à 02:00 (heure de Paris).\nCotes Unibet : Golden State Warriors 1.57, New Orleans Pelicans 2.10.\nAvis du bot : écarté — Forme insuffisante : 0V-5D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:30 San Antonio Spurs @ Memphis Grizzlies — écarté (cote trop basse) : favori San Antonio Spurs 1.23",
+   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Memphis Grizzlies (domicile), le 09/12 à 03:30 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.23, Memphis Grizzlies 3.30.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
