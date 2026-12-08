@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:11:32.055410+00:00",
+ "generated_at": "2026-12-08T05:38:46.781335+00:00",
  "matches": [
   {
    "id": "nba:d227a4aed470de9d15141e0e5fd3191e",
@@ -7,8 +7,8 @@
    "label": "Boston Celtics @ Atlanta Hawks",
    "time": "2026-12-09T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Boston Celtics @ Atlanta Hawks — écarté (l'outsider est en forme) : favori Boston Celtics 1.43",
-   "brief": "Match NBA : Boston Celtics (extérieur) contre Atlanta Hawks (domicile), le 09/12 à 01:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.43, Atlanta Hawks 2.40.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Boston Celtics 4-6 vs Atlanta Hawks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Boston Celtics @ Atlanta Hawks — écarté (l'outsider est en forme) : favori Boston Celtics 1.40",
+   "brief": "Match NBA : Boston Celtics (extérieur) contre Atlanta Hawks (domicile), le 09/12 à 01:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.40, Atlanta Hawks 2.45.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Boston Celtics 4-6 vs Atlanta Hawks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:c3b57d1696c9a70238a581ec77f73205",
@@ -16,8 +16,8 @@
    "label": "San Antonio Spurs @ Memphis Grizzlies",
    "time": "2026-12-09T02:30:00+00:00",
    "verdict": "Écarté",
-   "line": "03:30 San Antonio Spurs @ Memphis Grizzlies — écarté (cote trop basse) : favori San Antonio Spurs 1.23",
-   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Memphis Grizzlies (domicile), le 09/12 à 03:30 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.23, Memphis Grizzlies 3.30.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:30 San Antonio Spurs @ Memphis Grizzlies — écarté (cote trop basse) : favori San Antonio Spurs 1.21",
+   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Memphis Grizzlies (domicile), le 09/12 à 03:30 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.21, Memphis Grizzlies 3.50.\nAvis du bot : écarté — Cote trop basse : Favori à 1.21 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
