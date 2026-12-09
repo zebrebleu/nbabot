@@ -1,15 +1,4 @@
 {
- "generated_at": "2026-12-08T20:28:08.202016+00:00",
- "matches": [
-  {
-   "id": "foot:espn-401882849",
-   "sport": "foot",
-   "label": "Rayo Vallecano – Athletic Club",
-   "competition": "Liga",
-   "time": "2026-12-09T19:00:00+00:00",
-   "verdict": "En attente",
-   "line": "20:00 Rayo Vallecano – Athletic Club — pas encore de cote Unibet [Liga]",
-   "brief": "Match de foot (Liga) : Rayo Vallecano (domicile) contre Athletic Club (extérieur), le 09/12 à 20:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  }
- ]
+ "generated_at": "2026-12-09T23:28:09.405845+00:00",
+ "matches": []
 }
