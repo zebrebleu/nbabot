@@ -1,23 +1,122 @@
 {
- "generated_at": "2026-12-08T20:27:59.490135+00:00",
+ "generated_at": "2026-12-09T04:18:02.360689+00:00",
  "matches": [
   {
-   "id": "nba:d227a4aed470de9d15141e0e5fd3191e",
+   "id": "nba:espn-401937107",
    "sport": "nba",
-   "label": "Boston Celtics @ Atlanta Hawks",
-   "time": "2026-12-09T00:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "01:00 Boston Celtics @ Atlanta Hawks — écarté (l'outsider est en forme) : favori Boston Celtics 1.43",
-   "brief": "Match NBA : Boston Celtics (extérieur) contre Atlanta Hawks (domicile), le 09/12 à 01:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.43, Atlanta Hawks 2.50.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Boston Celtics 4-6 vs Atlanta Hawks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "label": "New York Knicks @ Charlotte Hornets",
+   "time": "2026-12-11T00:00:00+00:00",
+   "verdict": "En attente",
+   "line": "01:00 New York Knicks @ Charlotte Hornets — pas encore de cote Unibet",
+   "brief": "Match NBA : New York Knicks (extérieur) contre Charlotte Hornets (domicile), le 11/12 à 01:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
-   "id": "nba:c3b57d1696c9a70238a581ec77f73205",
+   "id": "nba:espn-401937108",
    "sport": "nba",
-   "label": "San Antonio Spurs @ Memphis Grizzlies",
-   "time": "2026-12-09T02:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "03:30 San Antonio Spurs @ Memphis Grizzlies — écarté (cote trop basse) : favori San Antonio Spurs 1.24",
-   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Memphis Grizzlies (domicile), le 09/12 à 03:30 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.24, Memphis Grizzlies 3.85.\nAvis du bot : écarté — Cote trop basse : Favori à 1.24 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "label": "Chicago Bulls @ Orlando Magic",
+   "time": "2026-12-11T00:00:00+00:00",
+   "verdict": "En attente",
+   "line": "01:00 Chicago Bulls @ Orlando Magic — pas encore de cote Unibet",
+   "brief": "Match NBA : Chicago Bulls (extérieur) contre Orlando Magic (domicile), le 11/12 à 01:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937109",
+   "sport": "nba",
+   "label": "Indiana Pacers @ Washington Wizards",
+   "time": "2026-12-11T00:00:00+00:00",
+   "verdict": "En attente",
+   "line": "01:00 Indiana Pacers @ Washington Wizards — pas encore de cote Unibet",
+   "brief": "Match NBA : Indiana Pacers (extérieur) contre Washington Wizards (domicile), le 11/12 à 01:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401938680",
+   "sport": "nba",
+   "label": "Detroit Pistons @ Philadelphia 76ers",
+   "time": "2026-12-11T00:00:00+00:00",
+   "verdict": "En attente",
+   "line": "01:00 Detroit Pistons @ Philadelphia 76ers — pas encore de cote Unibet",
+   "brief": "Match NBA : Detroit Pistons (extérieur) contre Philadelphia 76ers (domicile), le 11/12 à 01:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937110",
+   "sport": "nba",
+   "label": "New Orleans Pelicans @ Brooklyn Nets",
+   "time": "2026-12-11T00:30:00+00:00",
+   "verdict": "En attente",
+   "line": "01:30 New Orleans Pelicans @ Brooklyn Nets — pas encore de cote Unibet",
+   "brief": "Match NBA : New Orleans Pelicans (extérieur) contre Brooklyn Nets (domicile), le 11/12 à 01:30 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937111",
+   "sport": "nba",
+   "label": "Cleveland Cavaliers @ Miami Heat",
+   "time": "2026-12-11T00:30:00+00:00",
+   "verdict": "En attente",
+   "line": "01:30 Cleveland Cavaliers @ Miami Heat — pas encore de cote Unibet",
+   "brief": "Match NBA : Cleveland Cavaliers (extérieur) contre Miami Heat (domicile), le 11/12 à 01:30 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937112",
+   "sport": "nba",
+   "label": "Toronto Raptors @ Milwaukee Bucks",
+   "time": "2026-12-11T01:00:00+00:00",
+   "verdict": "En attente",
+   "line": "02:00 Toronto Raptors @ Milwaukee Bucks — pas encore de cote Unibet",
+   "brief": "Match NBA : Toronto Raptors (extérieur) contre Milwaukee Bucks (domicile), le 11/12 à 02:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401938765",
+   "sport": "nba",
+   "label": "Portland Trail Blazers @ Dallas Mavericks",
+   "time": "2026-12-11T01:00:00+00:00",
+   "verdict": "En attente",
+   "line": "02:00 Portland Trail Blazers @ Dallas Mavericks — pas encore de cote Unibet",
+   "brief": "Match NBA : Portland Trail Blazers (extérieur) contre Dallas Mavericks (domicile), le 11/12 à 02:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937113",
+   "sport": "nba",
+   "label": "Oklahoma City Thunder @ Phoenix Suns",
+   "time": "2026-12-11T02:00:00+00:00",
+   "verdict": "En attente",
+   "line": "03:00 Oklahoma City Thunder @ Phoenix Suns — pas encore de cote Unibet",
+   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Phoenix Suns (domicile), le 11/12 à 03:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937114",
+   "sport": "nba",
+   "label": "Denver Nuggets @ Golden State Warriors",
+   "time": "2026-12-11T03:00:00+00:00",
+   "verdict": "En attente",
+   "line": "04:00 Denver Nuggets @ Golden State Warriors — pas encore de cote Unibet",
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Golden State Warriors (domicile), le 11/12 à 04:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937115",
+   "sport": "nba",
+   "label": "Utah Jazz @ Los Angeles Lakers",
+   "time": "2026-12-11T03:00:00+00:00",
+   "verdict": "En attente",
+   "line": "04:00 Utah Jazz @ Los Angeles Lakers — pas encore de cote Unibet",
+   "brief": "Match NBA : Utah Jazz (extérieur) contre Los Angeles Lakers (domicile), le 11/12 à 04:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937116",
+   "sport": "nba",
+   "label": "Minnesota Timberwolves @ Sacramento Kings",
+   "time": "2026-12-11T03:00:00+00:00",
+   "verdict": "En attente",
+   "line": "04:00 Minnesota Timberwolves @ Sacramento Kings — pas encore de cote Unibet",
+   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre Sacramento Kings (domicile), le 11/12 à 04:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "nba:espn-401937117",
+   "sport": "nba",
+   "label": "Houston Rockets @ LA Clippers",
+   "time": "2026-12-11T03:30:00+00:00",
+   "verdict": "En attente",
+   "line": "04:30 Houston Rockets @ LA Clippers — pas encore de cote Unibet",
+   "brief": "Match NBA : Houston Rockets (extérieur) contre LA Clippers (domicile), le 11/12 à 04:30 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
