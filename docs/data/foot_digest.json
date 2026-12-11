@@ -1,4 +1,55 @@
 {
- "generated_at": "2026-12-09T23:28:09.405845+00:00",
- "matches": []
+ "generated_at": "2026-12-11T01:34:14.446780+00:00",
+ "matches": [
+  {
+   "id": "foot:dd58d91fd38ea068041fc37be366c5eb",
+   "sport": "foot",
+   "label": "Hamburg SV – Schalke 04",
+   "competition": "Bundesliga",
+   "time": "2026-12-11T19:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "20:30 Hamburg SV – Schalke 04 — écarté (favori pas assez net) : favori Hamburg SV 2.15 [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : Hamburg SV (domicile) contre Schalke 04 (extérieur), le 11/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Hamburg SV 2.15, nul 3.30, Schalke 04 2.85.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.15, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:04006bf5491b1c28063fcc8f2dfeda90",
+   "sport": "foot",
+   "label": "AJ Auxerre – Toulouse",
+   "competition": "Ligue 1",
+   "time": "2026-12-11T19:45:00+00:00",
+   "verdict": "Écarté",
+   "line": "20:45 AJ Auxerre – Toulouse — écarté (forme insuffisante) : favori Toulouse 1.78 [Ligue 1]",
+   "brief": "Match de foot (Ligue 1) : AJ Auxerre (domicile) contre Toulouse (extérieur), le 11/12 à 20:45 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : AJ Auxerre 3.80, nul 3.80, Toulouse 1.78.\nAvis du bot : écarté — Forme insuffisante : DVNVD sur les 5 derniers (1.4 point par match).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:1b63a3566be0565c98f62582f98a34e3",
+   "sport": "foot",
+   "label": "Udinese – Frosinone",
+   "competition": "Serie A",
+   "time": "2026-12-11T19:45:00+00:00",
+   "verdict": "Écarté",
+   "line": "20:45 Udinese – Frosinone — écarté (favori pas assez net) : favori Frosinone 2.05 [Serie A]",
+   "brief": "Match de foot (Serie A) : Udinese (domicile) contre Frosinone (extérieur), le 11/12 à 20:45 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Udinese 2.90, nul 3.50, Frosinone 2.05.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.05, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:47bfe91f9fbf172b58a05ba2416f2f32",
+   "sport": "foot",
+   "label": "Elche – Sevilla",
+   "competition": "Liga",
+   "time": "2026-12-11T20:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "21:00 Elche – Sevilla — écarté (favori pas assez net) : favori Sevilla 1.84 [Liga]",
+   "brief": "Match de foot (Liga) : Elche (domicile) contre Sevilla (extérieur), le 11/12 à 21:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Elche 3.85, nul 3.50, Sevilla 1.84.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.84, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:1f5686124b17d6802d5f8ed5cbbfa1b1",
+   "sport": "foot",
+   "label": "Levante – Alavés",
+   "competition": "Liga",
+   "time": "2026-12-12T13:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "14:00 Levante – Alavés — écarté (favori pas assez net) : favori Alavés 2.40 [Liga]",
+   "brief": "Match de foot (Liga) : Levante (domicile) contre Alavés (extérieur), le 12/12 à 14:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Levante 2.55, nul 3.20, Alavés 2.40.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.40, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  }
+ ]
 }
