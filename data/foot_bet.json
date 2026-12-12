@@ -1,0 +1,55 @@
+{
+ "created": "2026-12-12T01:31:50.483559+00:00",
+ "created_label": "samedi 12/12 à 02:31",
+ "bets": [
+  {
+   "option": "Option 1 · Pari simple",
+   "kind": "Pari simple",
+   "total": 1.76,
+   "stake": 15,
+   "legs": [
+    {
+     "event_id": "3baadc83020fffc88db62884a1069b73",
+     "pick": "RB Leipzig",
+     "opponent": "FC Cologne",
+     "pick_id": "11420",
+     "opp_id": "122",
+     "odds": 1.76,
+     "tournament": "Bundesliga",
+     "commence": "2026-12-12T14:30:00+00:00",
+     "time": "12/12 15:30"
+    }
+   ]
+  },
+  {
+   "option": "Option 2 · Combiné",
+   "kind": "Combiné de 2 matchs",
+   "total": 1.92,
+   "stake": 15,
+   "legs": [
+    {
+     "event_id": "8355d2b362515c39c6512b7ae68a9ee1",
+     "pick": "Paris Saint-Germain",
+     "opponent": "Paris FC",
+     "pick_id": "160",
+     "opp_id": "6851",
+     "odds": 1.38,
+     "tournament": "Ligue 1",
+     "commence": "2026-12-12T16:15:00+00:00",
+     "time": "12/12 17:15"
+    },
+    {
+     "event_id": "52a005e23716872fc40b6471bdfcc80f",
+     "pick": "Real Betis",
+     "opponent": "Racing Santander",
+     "pick_id": "244",
+     "opp_id": "87",
+     "odds": 1.39,
+     "tournament": "Liga",
+     "commence": "2026-12-12T20:00:00+00:00",
+     "time": "12/12 21:00"
+    }
+   ]
+  }
+ ]
+}
