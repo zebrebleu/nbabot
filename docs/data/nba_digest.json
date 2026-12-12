@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:41:40.152781+00:00",
+ "generated_at": "2026-12-12T10:17:15.616091+00:00",
  "matches": [
   {
    "id": "nba:2bc28d93b1ed10f1fe59e33cbcff8120",
@@ -16,8 +16,8 @@
    "label": "Charlotte Hornets @ Washington Wizards",
    "time": "2026-12-13T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Charlotte Hornets @ Washington Wizards — écarté (forme insuffisante) : favori Washington Wizards 1.77",
-   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Washington Wizards (domicile), le 13/12 à 01:00 (heure de Paris).\nCotes Unibet : Charlotte Hornets 1.87, Washington Wizards 1.77.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Charlotte Hornets @ Washington Wizards — écarté (forme insuffisante) : favori Washington Wizards 1.76",
+   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Washington Wizards (domicile), le 13/12 à 01:00 (heure de Paris).\nCotes Unibet : Charlotte Hornets 1.88, Washington Wizards 1.76.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:ce52f05acc97569d227181b0b9bc145d",
@@ -70,8 +70,8 @@
    "label": "Atlanta Hawks @ Portland Trail Blazers",
    "time": "2026-12-13T03:00:00+00:00",
    "verdict": "Écarté",
-   "line": "04:00 Atlanta Hawks @ Portland Trail Blazers — écarté (la cote du favori monte) : favori Portland Trail Blazers 1.73",
-   "brief": "Match NBA : Atlanta Hawks (extérieur) contre Portland Trail Blazers (domicile), le 13/12 à 04:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 1.88, Portland Trail Blazers 1.73.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.66 → 1.73 (+4.2%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:00 Atlanta Hawks @ Portland Trail Blazers — écarté (la cote du favori monte) : favori Portland Trail Blazers 1.74",
+   "brief": "Match NBA : Atlanta Hawks (extérieur) contre Portland Trail Blazers (domicile), le 13/12 à 04:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 1.91, Portland Trail Blazers 1.74.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.66 → 1.74 (+4.8%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
