@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:31:39.877173+00:00",
+ "generated_at": "2026-12-12T06:45:50.272094+00:00",
  "matches": [
   {
    "id": "nba:2bc28d93b1ed10f1fe59e33cbcff8120",
@@ -7,8 +7,8 @@
    "label": "Milwaukee Bucks @ Memphis Grizzlies",
    "time": "2026-12-12T22:00:00+00:00",
    "verdict": "Écarté",
-   "line": "23:00 Milwaukee Bucks @ Memphis Grizzlies — écarté (cote trop basse) : favori Memphis Grizzlies 1.22",
-   "brief": "Match NBA : Milwaukee Bucks (extérieur) contre Memphis Grizzlies (domicile), le 12/12 à 23:00 (heure de Paris).\nCotes Unibet : Milwaukee Bucks 3.45, Memphis Grizzlies 1.22.\nAvis du bot : écarté — Cote trop basse : Favori à 1.22 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "23:00 Milwaukee Bucks @ Memphis Grizzlies — écarté (cote trop basse) : favori Memphis Grizzlies 1.21",
+   "brief": "Match NBA : Milwaukee Bucks (extérieur) contre Memphis Grizzlies (domicile), le 12/12 à 23:00 (heure de Paris).\nCotes Unibet : Milwaukee Bucks 3.65, Memphis Grizzlies 1.21.\nAvis du bot : écarté — Cote trop basse : Favori à 1.21 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:60f59ebe9a78cc2431a8f7222a5c2c4b",
@@ -16,8 +16,8 @@
    "label": "Charlotte Hornets @ Washington Wizards",
    "time": "2026-12-13T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Charlotte Hornets @ Washington Wizards — écarté (forme insuffisante) : favori Washington Wizards 1.80",
-   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Washington Wizards (domicile), le 13/12 à 01:00 (heure de Paris).\nCotes Unibet : Charlotte Hornets 1.81, Washington Wizards 1.80.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Charlotte Hornets @ Washington Wizards — écarté (forme insuffisante) : favori Washington Wizards 1.79",
+   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Washington Wizards (domicile), le 13/12 à 01:00 (heure de Paris).\nCotes Unibet : Charlotte Hornets 1.85, Washington Wizards 1.79.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:ce52f05acc97569d227181b0b9bc145d",
@@ -25,8 +25,8 @@
    "label": "Orlando Magic @ Philadelphia 76ers",
    "time": "2026-12-13T00:30:00+00:00",
    "verdict": "Écarté",
-   "line": "01:30 Orlando Magic @ Philadelphia 76ers — écarté (blessure importante) : favori Philadelphia 76ers 1.55",
-   "brief": "Match NBA : Orlando Magic (extérieur) contre Philadelphia 76ers (domicile), le 13/12 à 01:30 (heure de Paris).\nCotes Unibet : Orlando Magic 2.15, Philadelphia 76ers 1.55.\nAvis du bot : écarté — Blessure importante : 3 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Philadelphia 76ers absente de KEY_PLAYERS) : Dean Wade (Out), Jaylen Brown (Out), Ariel Hukporti (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:30 Orlando Magic @ Philadelphia 76ers — écarté (blessure importante) : favori Philadelphia 76ers 1.56",
+   "brief": "Match NBA : Orlando Magic (extérieur) contre Philadelphia 76ers (domicile), le 13/12 à 01:30 (heure de Paris).\nCotes Unibet : Orlando Magic 2.20, Philadelphia 76ers 1.56.\nAvis du bot : écarté — Blessure importante : 3 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Philadelphia 76ers absente de KEY_PLAYERS) : Dean Wade (Out), Jaylen Brown (Out), Ariel Hukporti (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:85fb474afed9c2bc86f25ee774cce375",
@@ -43,8 +43,8 @@
    "label": "New York Knicks @ Miami Heat",
    "time": "2026-12-13T01:30:00+00:00",
    "verdict": "À jouer",
-   "line": "02:30 New York Knicks @ Miami Heat — À JOUER : Miami Heat 1.64 (56% estimé)",
-   "brief": "Match NBA : New York Knicks (extérieur) contre Miami Heat (domicile), le 13/12 à 02:30 (heure de Paris).\nCotes Unibet : New York Knicks 1.97, Miami Heat 1.64.\nAvis du bot : à jouer — Miami Heat gagne, confiance prudente, chances estimées 56%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 8V-2D contre 5V-5D ; Solide à domicile : 9V-3D cette saison ; New York Knicks diminué : 3 absents ou incertains ; A déjà battu New York Knicks cette saison.\nPoints de vigilance : Cote de 1.64 : favori moins net, une défaite est plausible ; Cote Unibet en dessous du marché (61% implicite contre 56% estimé) ; Perd souvent contre New York Knicks : 4-7 depuis 2023-24.\nForme récente (10 derniers matchs) : Miami Heat : 8V-2D, 1 victoire de suite, écart moyen +6.7 pts/match / New York Knicks : 5V-5D, 1 victoire de suite, écart moyen -0.6 pts/match\nFace-à-face depuis 2023-24 : Miami Heat 4V-7D contre New York Knicks / Derniers : 11/2025 D 132-140, 11/2025 V 115-113, 12/2025 D 125-132, 11/2026 V 108-105\nConfrontations cette saison : victoire 108-105\nSaisons précédentes : Miami Heat : 2025-26 43V-39D · 2024-25 37V-45D · 2023-24 46V-36D / New York Knicks : 2025-26 54V-29D · 2024-25 51V-31D · 2023-24 50V-32D\nBilan de la saison : Miami Heat : 15V-8D (7e NBA) · à domicile 9V-3D / New York Knicks : 13V-11D (15e NBA) · à l'extérieur 6V-5D\nRepos et calendrier : Miami Heat : 2 jour(s) de repos / New York Knicks : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:30 New York Knicks @ Miami Heat — À JOUER : Miami Heat 1.63 (55% estimé)",
+   "brief": "Match NBA : New York Knicks (extérieur) contre Miami Heat (domicile), le 13/12 à 02:30 (heure de Paris).\nCotes Unibet : New York Knicks 2.00, Miami Heat 1.63.\nAvis du bot : à jouer — Miami Heat gagne, confiance prudente, chances estimées 55%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 8V-2D contre 5V-5D ; Solide à domicile : 9V-3D cette saison ; New York Knicks diminué : 3 absents ou incertains ; A déjà battu New York Knicks cette saison.\nPoints de vigilance : Cote de 1.63 : favori moins net, une défaite est plausible ; Cote Unibet en dessous du marché (61% implicite contre 55% estimé) ; Perd souvent contre New York Knicks : 4-7 depuis 2023-24.\nForme récente (10 derniers matchs) : Miami Heat : 8V-2D, 1 victoire de suite, écart moyen +6.7 pts/match / New York Knicks : 5V-5D, 1 victoire de suite, écart moyen -0.6 pts/match\nFace-à-face depuis 2023-24 : Miami Heat 4V-7D contre New York Knicks / Derniers : 11/2025 D 132-140, 11/2025 V 115-113, 12/2025 D 125-132, 11/2026 V 108-105\nConfrontations cette saison : victoire 108-105\nSaisons précédentes : Miami Heat : 2025-26 43V-39D · 2024-25 37V-45D · 2023-24 46V-36D / New York Knicks : 2025-26 54V-29D · 2024-25 51V-31D · 2023-24 50V-32D\nBilan de la saison : Miami Heat : 15V-8D (7e NBA) · à domicile 9V-3D / New York Knicks : 13V-11D (15e NBA) · à l'extérieur 6V-5D\nRepos et calendrier : Miami Heat : 2 jour(s) de repos / New York Knicks : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:8a13fda6e93d0296138ec932e27ce4c7",
@@ -52,8 +52,8 @@
    "label": "Minnesota Timberwolves @ Phoenix Suns",
    "time": "2026-12-13T02:00:00+00:00",
    "verdict": "Écarté",
-   "line": "03:00 Minnesota Timberwolves @ Phoenix Suns — écarté (blessure importante) : favori Minnesota Timberwolves 1.59",
-   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre Phoenix Suns (domicile), le 13/12 à 03:00 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.59, Phoenix Suns 2.05.\nAvis du bot : écarté — Blessure importante : Franchise player Anthony Edwards : Out.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:00 Minnesota Timberwolves @ Phoenix Suns — écarté (la cote du favori monte) : favori Minnesota Timberwolves 1.66",
+   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre Phoenix Suns (domicile), le 13/12 à 03:00 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.66, Phoenix Suns 1.97.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.59 → 1.66 (+4.4%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:35922eac8c75252400466bad9209f15b",
@@ -61,8 +61,8 @@
    "label": "Denver Nuggets @ Utah Jazz",
    "time": "2026-12-13T02:30:00+00:00",
    "verdict": "Écarté",
-   "line": "03:30 Denver Nuggets @ Utah Jazz — écarté (forme insuffisante) : favori Denver Nuggets 1.39",
-   "brief": "Match NBA : Denver Nuggets (extérieur) contre Utah Jazz (domicile), le 13/12 à 03:30 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.39, Utah Jazz 2.50.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:30 Denver Nuggets @ Utah Jazz — écarté (forme insuffisante) : favori Denver Nuggets 1.40",
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Utah Jazz (domicile), le 13/12 à 03:30 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.40, Utah Jazz 2.55.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:eb651a48ccd86464f3eb0a41dd67d465",
@@ -70,8 +70,8 @@
    "label": "Atlanta Hawks @ Portland Trail Blazers",
    "time": "2026-12-13T03:00:00+00:00",
    "verdict": "Écarté",
-   "line": "04:00 Atlanta Hawks @ Portland Trail Blazers — écarté (l'outsider est en forme) : favori Portland Trail Blazers 1.66",
-   "brief": "Match NBA : Atlanta Hawks (extérieur) contre Portland Trail Blazers (domicile), le 13/12 à 04:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 1.93, Portland Trail Blazers 1.66.\nAvis du bot : écarté — L'outsider est en forme : L'outsider est en meilleure forme : Portland Trail Blazers 6-4 vs Atlanta Hawks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:00 Atlanta Hawks @ Portland Trail Blazers — écarté (l'outsider est en forme) : favori Portland Trail Blazers 1.71",
+   "brief": "Match NBA : Atlanta Hawks (extérieur) contre Portland Trail Blazers (domicile), le 13/12 à 04:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 1.91, Portland Trail Blazers 1.71.\nAvis du bot : écarté — L'outsider est en forme : L'outsider est en meilleure forme : Portland Trail Blazers 6-4 vs Atlanta Hawks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
