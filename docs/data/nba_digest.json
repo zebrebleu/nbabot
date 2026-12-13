@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:23:09.704770+00:00",
+ "generated_at": "2026-12-13T06:49:23.599684+00:00",
  "matches": [
   {
    "id": "nba:e7d2881a1bd0c61f732933569147c0e1",
@@ -7,8 +7,8 @@
    "label": "Boston Celtics @ Brooklyn Nets",
    "time": "2026-12-13T20:00:00+00:00",
    "verdict": "À jouer",
-   "line": "21:00 Boston Celtics @ Brooklyn Nets — À JOUER : Boston Celtics 1.25 (74% estimé)",
-   "brief": "Match NBA : Boston Celtics (extérieur) contre Brooklyn Nets (domicile), le 13/12 à 21:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.25, Brooklyn Nets 3.30.\nAvis du bot : à jouer — Boston Celtics gagne, confiance prudente, chances estimées 74%, mise conseillée 15 €.\nAtouts : Écart de niveau marqué : +5.9 pts/match contre -4.1 pts/match ; Brooklyn Nets diminué : 3 absents ou incertains ; A déjà battu Brooklyn Nets cette saison ; Domine les face-à-face : 12-1 depuis 2023-24.\nPoints de vigilance : Brooklyn Nets a eu plus de repos (3 jour(s) de repos contre 2 jour(s) de repos) ; Cote Unibet en dessous du marché (80% implicite contre 74% estimé).\nForme récente (10 derniers matchs) : Boston Celtics : 6V-4D, 5 victoires de suite, écart moyen +5.9 pts/match / Brooklyn Nets : 5V-5D, 3 victoires de suite, écart moyen -4.1 pts/match\nFace-à-face depuis 2023-24 : Boston Celtics 12V-1D contre Brooklyn Nets / Derniers : 11/2025 D 105-113, 01/2026 V 130-126, 02/2026 V 148-111, 10/2026 V 125-124\nConfrontations cette saison : victoire 125-124\nSaisons précédentes : Boston Celtics : 2025-26 56V-26D · 2024-25 61V-21D · 2023-24 64V-18D / Brooklyn Nets : 2025-26 20V-62D · 2024-25 26V-56D · 2023-24 32V-50D\nBilan de la saison : Boston Celtics : 17V-8D (7e NBA) · à l'extérieur 9V-6D / Brooklyn Nets : 8V-15D (24e NBA) · à domicile 2V-7D\nRepos et calendrier : Boston Celtics : 2 jour(s) de repos / Brooklyn Nets : 3 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "21:00 Boston Celtics @ Brooklyn Nets — À JOUER : Boston Celtics 1.27 (73% estimé)",
+   "brief": "Match NBA : Boston Celtics (extérieur) contre Brooklyn Nets (domicile), le 13/12 à 21:00 (heure de Paris).\nCotes Unibet : Boston Celtics 1.27, Brooklyn Nets 3.20.\nAvis du bot : à jouer — Boston Celtics gagne, confiance prudente, chances estimées 73%, mise conseillée 15 €.\nAtouts : Écart de niveau marqué : +5.9 pts/match contre -4.1 pts/match ; Brooklyn Nets diminué : 3 absents ou incertains ; A déjà battu Brooklyn Nets cette saison ; Domine les face-à-face : 12-1 depuis 2023-24.\nPoints de vigilance : Brooklyn Nets a eu plus de repos (3 jour(s) de repos contre 2 jour(s) de repos) ; Cote Unibet en dessous du marché (79% implicite contre 73% estimé).\nForme récente (10 derniers matchs) : Boston Celtics : 6V-4D, 5 victoires de suite, écart moyen +5.9 pts/match / Brooklyn Nets : 5V-5D, 3 victoires de suite, écart moyen -4.1 pts/match\nFace-à-face depuis 2023-24 : Boston Celtics 12V-1D contre Brooklyn Nets / Derniers : 11/2025 D 105-113, 01/2026 V 130-126, 02/2026 V 148-111, 10/2026 V 125-124\nConfrontations cette saison : victoire 125-124\nSaisons précédentes : Boston Celtics : 2025-26 56V-26D · 2024-25 61V-21D · 2023-24 64V-18D / Brooklyn Nets : 2025-26 20V-62D · 2024-25 26V-56D · 2023-24 32V-50D\nBilan de la saison : Boston Celtics : 17V-8D (7e NBA) · à l'extérieur 9V-6D / Brooklyn Nets : 8V-15D (24e NBA) · à domicile 2V-7D\nRepos et calendrier : Boston Celtics : 2 jour(s) de repos / Brooklyn Nets : 3 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:61b7d7b7751ca34c201d398804342eea",
@@ -35,7 +35,7 @@
    "time": "2026-12-13T23:00:00+00:00",
    "verdict": "Écarté",
    "line": "00:00 Houston Rockets @ Chicago Bulls — écarté (cote trop basse) : favori Houston Rockets 1.18",
-   "brief": "Match NBA : Houston Rockets (extérieur) contre Chicago Bulls (domicile), le 14/12 à 00:00 (heure de Paris).\nCotes Unibet : Houston Rockets 1.18, Chicago Bulls 3.90.\nAvis du bot : écarté — Cote trop basse : Favori à 1.18 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Houston Rockets (extérieur) contre Chicago Bulls (domicile), le 14/12 à 00:00 (heure de Paris).\nCotes Unibet : Houston Rockets 1.18, Chicago Bulls 3.95.\nAvis du bot : écarté — Cote trop basse : Favori à 1.18 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:ad23131e87eabaccf5cc629e9f93d8e3",
@@ -44,7 +44,7 @@
    "time": "2026-12-14T00:00:00+00:00",
    "verdict": "Écarté",
    "line": "01:00 LA Clippers @ San Antonio Spurs — écarté (blessure importante) : favori San Antonio Spurs 1.36",
-   "brief": "Match NBA : LA Clippers (extérieur) contre San Antonio Spurs (domicile), le 14/12 à 01:00 (heure de Paris).\nCotes Unibet : LA Clippers 2.70, San Antonio Spurs 1.36.\nAvis du bot : écarté — Blessure importante : Franchise player Victor Wembanyama : Day-To-Day.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : LA Clippers (extérieur) contre San Antonio Spurs (domicile), le 14/12 à 01:00 (heure de Paris).\nCotes Unibet : LA Clippers 2.75, San Antonio Spurs 1.36.\nAvis du bot : écarté — Blessure importante : Franchise player Victor Wembanyama : Day-To-Day.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:06790e6c20f16ac2be8cda9f8a0f53a5",
