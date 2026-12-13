@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-13T00:09:11.845148+00:00",
+ "generated_at": "2026-12-13T23:48:34.738835+00:00",
  "leagues": {
   "Ligue 1": {
-   "matchs_espn": 3,
-   "cotes": 12,
-   "rapprochés": 3,
+   "matchs_espn": 0,
+   "cotes": 0,
+   "rapprochés": 0,
    "matchs_lus_sur_10_jours": 9
   },
   "Liga": {
-   "matchs_espn": 4,
-   "cotes": 15,
-   "rapprochés": 4,
+   "matchs_espn": 1,
+   "cotes": 21,
+   "rapprochés": 1,
    "matchs_lus_sur_10_jours": 11
   },
   "Premier League": {
-   "matchs_espn": 5,
+   "matchs_espn": 1,
    "cotes": 21,
-   "rapprochés": 5,
+   "rapprochés": 1,
    "matchs_lus_sur_10_jours": 10
   },
   "Serie A": {
-   "matchs_espn": 4,
-   "cotes": 16,
-   "rapprochés": 4,
+   "matchs_espn": 2,
+   "cotes": 22,
+   "rapprochés": 2,
    "matchs_lus_sur_10_jours": 10
   },
   "Bundesliga": {
-   "matchs_espn": 3,
-   "cotes": 12,
-   "rapprochés": 3,
+   "matchs_espn": 0,
+   "cotes": 0,
+   "rapprochés": 0,
    "matchs_lus_sur_10_jours": 9
   }
  },
- "credits_used": 5,
+ "credits_used": 3,
  "unmatched": [],
- "matches": 19,
- "equipes_avec_resultats": 38,
- "equipes_avec_historique": 36,
+ "matches": 4,
+ "equipes_avec_resultats": 8,
+ "equipes_avec_historique": 7,
  "espn_brut": {
   "uefa.champions (jour par jour)": 18,
   "uefa.europa (jour par jour)": 18,
