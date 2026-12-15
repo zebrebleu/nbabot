@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:09:32.752405+00:00",
+ "generated_at": "2026-12-15T10:59:16.053526+00:00",
  "matches": [
   {
    "id": "nba:e57194a2289b9f9bbc6466242a468a0b",
@@ -7,8 +7,8 @@
    "label": "San Antonio Spurs @ Cleveland Cavaliers",
    "time": "2026-12-16T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 San Antonio Spurs @ Cleveland Cavaliers — écarté (forme insuffisante) : favori San Antonio Spurs 1.46",
-   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Cleveland Cavaliers (domicile), le 16/12 à 02:00 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.46, Cleveland Cavaliers 2.40.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 San Antonio Spurs @ Cleveland Cavaliers — écarté (forme insuffisante) : favori San Antonio Spurs 1.48",
+   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Cleveland Cavaliers (domicile), le 16/12 à 02:00 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.48, Cleveland Cavaliers 2.50.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:bade1318616ed803656414ff90a37fb5",
@@ -16,8 +16,8 @@
    "label": "Denver Nuggets @ Portland Trail Blazers",
    "time": "2026-12-16T04:00:00+00:00",
    "verdict": "Écarté",
-   "line": "05:00 Denver Nuggets @ Portland Trail Blazers — écarté (trop de déplacements) : favori Denver Nuggets 1.73",
-   "brief": "Match NBA : Denver Nuggets (extérieur) contre Portland Trail Blazers (domicile), le 16/12 à 05:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.73, Portland Trail Blazers 1.92.\nAvis du bot : écarté — Trop de déplacements : 3e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "05:00 Denver Nuggets @ Portland Trail Blazers — écarté (trop de déplacements) : favori Denver Nuggets 1.75",
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Portland Trail Blazers (domicile), le 16/12 à 05:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.75, Portland Trail Blazers 2.00.\nAvis du bot : écarté — Trop de déplacements : 3e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
