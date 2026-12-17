@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:05:44.174609+00:00",
+ "generated_at": "2026-12-17T18:39:05.480147+00:00",
  "matches": [
   {
    "id": "nba:e70266663a38061d0040939fdb73dfbf",
@@ -7,8 +7,8 @@
    "label": "Portland Trail Blazers @ Indiana Pacers",
    "time": "2026-12-18T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Portland Trail Blazers @ Indiana Pacers — écarté (forme insuffisante) : favori Portland Trail Blazers 1.69",
-   "brief": "Match NBA : Portland Trail Blazers (extérieur) contre Indiana Pacers (domicile), le 18/12 à 01:00 (heure de Paris).\nCotes Unibet : Portland Trail Blazers 1.69, Indiana Pacers 2.05.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Portland Trail Blazers @ Indiana Pacers — écarté (forme insuffisante) : favori Portland Trail Blazers 1.66",
+   "brief": "Match NBA : Portland Trail Blazers (extérieur) contre Indiana Pacers (domicile), le 18/12 à 01:00 (heure de Paris).\nCotes Unibet : Portland Trail Blazers 1.66, Indiana Pacers 2.10.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:bbac99a30df5c40cf51a325fe9bc2847",
@@ -16,8 +16,8 @@
    "label": "Dallas Mavericks @ Philadelphia 76ers",
    "time": "2026-12-18T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Dallas Mavericks @ Philadelphia 76ers — écarté (l'outsider est en forme) : favori Philadelphia 76ers 1.29",
-   "brief": "Match NBA : Dallas Mavericks (extérieur) contre Philadelphia 76ers (domicile), le 18/12 à 01:00 (heure de Paris).\nCotes Unibet : Dallas Mavericks 3.25, Philadelphia 76ers 1.29.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Philadelphia 76ers 4-6 vs Dallas Mavericks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Dallas Mavericks @ Philadelphia 76ers — écarté (l'outsider est en forme) : favori Philadelphia 76ers 1.28",
+   "brief": "Match NBA : Dallas Mavericks (extérieur) contre Philadelphia 76ers (domicile), le 18/12 à 01:00 (heure de Paris).\nCotes Unibet : Dallas Mavericks 3.50, Philadelphia 76ers 1.28.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Philadelphia 76ers 4-6 vs Dallas Mavericks 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:1dd29cca19d34e7c3ce46c2f17be593f",
@@ -26,7 +26,7 @@
    "time": "2026-12-18T02:00:00+00:00",
    "verdict": "Écarté",
    "line": "03:00 Atlanta Hawks @ Denver Nuggets — écarté (match piège) : favori Denver Nuggets 1.52",
-   "brief": "Match NBA : Atlanta Hawks (extérieur) contre Denver Nuggets (domicile), le 18/12 à 03:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 2.35, Denver Nuggets 1.52.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre Lakers (contender) dans 48 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Atlanta Hawks (extérieur) contre Denver Nuggets (domicile), le 18/12 à 03:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 2.40, Denver Nuggets 1.52.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre Lakers (contender) dans 48 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
