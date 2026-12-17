@@ -1,4 +1,35 @@
 {
- "generated_at": "2026-12-16T18:57:15.035363+00:00",
- "matches": []
+ "generated_at": "2026-12-17T15:05:53.587608+00:00",
+ "matches": [
+  {
+   "id": "foot:a59c135ff20f24b122d68dc19653f8b5",
+   "sport": "foot",
+   "label": "Frosinone – Lazio",
+   "competition": "Serie A",
+   "time": "2026-12-18T17:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "18:30 Frosinone – Lazio — écarté (favori pas assez net) : favori Lazio 2.05 [Serie A]",
+   "brief": "Match de foot (Serie A) : Frosinone (domicile) contre Lazio (extérieur), le 18/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Frosinone 2.80, nul 3.80, Lazio 2.05.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.05, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:026080c40e97796947786400a5843ec9",
+   "sport": "foot",
+   "label": "Bayern Munich – Werder Bremen",
+   "competition": "Bundesliga",
+   "time": "2026-12-18T19:30:00+00:00",
+   "verdict": "À jouer",
+   "line": "20:30 Bayern Munich – Werder Bremen — À JOUER : Bayern Munich 1.31 (70% estimé) [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : Bayern Munich (domicile) contre Werder Bremen (extérieur), le 18/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Bayern Munich 1.31, nul 5.40, Werder Bremen 6.10.\nAvis du bot : à jouer — Bayern Munich gagne, confiance moyenne, chances estimées 70%, mise conseillée 25 €.\nAtouts : Écart de niveau : +1.4 but/match contre +0.3 ; Domine les face-à-face : 5V-0N-1D ; Peu de risque de nul selon le marché (17%).\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 17% de risque de nul ; Cote Unibet en dessous du marché (76% implicite contre 70% estimé) ; Compositions et blessures : à vérifier avant le match (bouton « Demander à Claude »).\nForme (5 derniers matchs) : Bayern Munich : VNNVD (1.6 pt/match) / Werder Bremen : DVNDD (0.8 pt/match)\nFace-à-face depuis 2023-24 : Bayern Munich 5V-0N-1D · derniers : 09/2024 5-0, 02/2025 3-0, 09/2025 4-0, 02/2026 3-0\nClassement : Bayern Munich : 4e, 26 pts / Werder Bremen : 7e, 19 pts\nDomicile / extérieur : Bayern Munich à domicile : VVNNV / Werder Bremen à l'extérieur : NNVDD\nCalendrier : Bayern Munich : dernier match il y a 5 j (Bundesliga) / Werder Bremen : dernier match il y a 5 j (Bundesliga)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:2d1953b6e59e78fc4fa48b33501f0ed4",
+   "sport": "foot",
+   "label": "Lecce – Internazionale",
+   "competition": "Serie A",
+   "time": "2026-12-18T19:45:00+00:00",
+   "verdict": "Écarté",
+   "line": "20:45 Lecce – Internazionale — écarté (cote trop basse) : favori Internazionale 1.23 [Serie A]",
+   "brief": "Match de foot (Serie A) : Lecce (domicile) contre Internazionale (extérieur), le 18/12 à 20:45 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Lecce 8.10, nul 5.70, Internazionale 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  }
+ ]
 }

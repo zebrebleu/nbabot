@@ -1,0 +1,25 @@
+{
+ "created": "2026-12-17T15:05:53.587608+00:00",
+ "created_label": "jeudi 17/12 à 16:05",
+ "bets": [
+  {
+   "option": "Option 1 · Pari simple",
+   "kind": "Pari simple",
+   "total": 1.31,
+   "stake": 25,
+   "legs": [
+    {
+     "event_id": "026080c40e97796947786400a5843ec9",
+     "pick": "Bayern Munich",
+     "opponent": "Werder Bremen",
+     "pick_id": "132",
+     "opp_id": "137",
+     "odds": 1.31,
+     "tournament": "Bundesliga",
+     "commence": "2026-12-18T19:30:00+00:00",
+     "time": "18/12 20:30"
+    }
+   ]
+  }
+ ]
+}
