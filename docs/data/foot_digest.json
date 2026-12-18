@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:05:53.587608+00:00",
+ "generated_at": "2026-12-18T15:01:40.688099+00:00",
  "matches": [
   {
    "id": "foot:a59c135ff20f24b122d68dc19653f8b5",
@@ -8,8 +8,8 @@
    "competition": "Serie A",
    "time": "2026-12-18T17:30:00+00:00",
    "verdict": "Écarté",
-   "line": "18:30 Frosinone – Lazio — écarté (favori pas assez net) : favori Lazio 2.05 [Serie A]",
-   "brief": "Match de foot (Serie A) : Frosinone (domicile) contre Lazio (extérieur), le 18/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Frosinone 2.80, nul 3.80, Lazio 2.05.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.05, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "18:30 Frosinone – Lazio — écarté (favori pas assez net) : favori Lazio 1.94 [Serie A]",
+   "brief": "Match de foot (Serie A) : Frosinone (domicile) contre Lazio (extérieur), le 18/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Frosinone 3.00, nul 3.80, Lazio 1.94.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.94, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "foot:026080c40e97796947786400a5843ec9",
@@ -18,8 +18,8 @@
    "competition": "Bundesliga",
    "time": "2026-12-18T19:30:00+00:00",
    "verdict": "À jouer",
-   "line": "20:30 Bayern Munich – Werder Bremen — À JOUER : Bayern Munich 1.31 (70% estimé) [Bundesliga]",
-   "brief": "Match de foot (Bundesliga) : Bayern Munich (domicile) contre Werder Bremen (extérieur), le 18/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Bayern Munich 1.31, nul 5.40, Werder Bremen 6.10.\nAvis du bot : à jouer — Bayern Munich gagne, confiance moyenne, chances estimées 70%, mise conseillée 25 €.\nAtouts : Écart de niveau : +1.4 but/match contre +0.3 ; Domine les face-à-face : 5V-0N-1D ; Peu de risque de nul selon le marché (17%).\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 17% de risque de nul ; Cote Unibet en dessous du marché (76% implicite contre 70% estimé) ; Compositions et blessures : à vérifier avant le match (bouton « Demander à Claude »).\nForme (5 derniers matchs) : Bayern Munich : VNNVD (1.6 pt/match) / Werder Bremen : DVNDD (0.8 pt/match)\nFace-à-face depuis 2023-24 : Bayern Munich 5V-0N-1D · derniers : 09/2024 5-0, 02/2025 3-0, 09/2025 4-0, 02/2026 3-0\nClassement : Bayern Munich : 4e, 26 pts / Werder Bremen : 7e, 19 pts\nDomicile / extérieur : Bayern Munich à domicile : VVNNV / Werder Bremen à l'extérieur : NNVDD\nCalendrier : Bayern Munich : dernier match il y a 5 j (Bundesliga) / Werder Bremen : dernier match il y a 5 j (Bundesliga)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "20:30 Bayern Munich – Werder Bremen — À JOUER : Bayern Munich 1.31 (72% estimé) [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : Bayern Munich (domicile) contre Werder Bremen (extérieur), le 18/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Bayern Munich 1.31, nul 6.30, Werder Bremen 7.10.\nAvis du bot : à jouer — Bayern Munich gagne, confiance moyenne, chances estimées 72%, mise conseillée 25 €.\nAtouts : Écart de niveau : +1.4 but/match contre +0.3 ; Domine les face-à-face : 5V-0N-1D ; Peu de risque de nul selon le marché (16%).\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 16% de risque de nul ; Cote Unibet en dessous du marché (76% implicite contre 72% estimé) ; Compositions et blessures : à vérifier avant le match (bouton « Demander à Claude »).\nForme (5 derniers matchs) : Bayern Munich : VNNVD (1.6 pt/match) / Werder Bremen : DVNDD (0.8 pt/match)\nFace-à-face depuis 2023-24 : Bayern Munich 5V-0N-1D · derniers : 09/2024 5-0, 02/2025 3-0, 09/2025 4-0, 02/2026 3-0\nClassement : Bayern Munich : 4e, 26 pts / Werder Bremen : 7e, 19 pts\nDomicile / extérieur : Bayern Munich à domicile : VVNNV / Werder Bremen à l'extérieur : NNVDD\nCalendrier : Bayern Munich : dernier match il y a 5 j (Bundesliga) / Werder Bremen : dernier match il y a 5 j (Bundesliga)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "foot:2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -29,7 +29,177 @@
    "time": "2026-12-18T19:45:00+00:00",
    "verdict": "Écarté",
    "line": "20:45 Lecce – Internazionale — écarté (cote trop basse) : favori Internazionale 1.23 [Serie A]",
-   "brief": "Match de foot (Serie A) : Lecce (domicile) contre Internazionale (extérieur), le 18/12 à 20:45 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Lecce 8.10, nul 5.70, Internazionale 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match de foot (Serie A) : Lecce (domicile) contre Internazionale (extérieur), le 18/12 à 20:45 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Lecce 9.00, nul 5.40, Internazionale 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:fc73f0c76cc7c7d2a4c371486578dddd",
+   "sport": "foot",
+   "label": "Brentford – Newcastle United",
+   "competition": "Premier League",
+   "time": "2026-12-19T12:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "13:30 Brentford – Newcastle United — écarté (favori pas assez net) : favori Brentford 1.88 [Premier League]",
+   "brief": "Match de foot (Premier League) : Brentford (domicile) contre Newcastle United (extérieur), le 19/12 à 13:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Brentford 1.88, nul 3.60, Newcastle United 3.30.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.88, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:4e063d889e9d5d8bc623315204500961",
+   "sport": "foot",
+   "label": "Sevilla – Racing Santander",
+   "competition": "Liga",
+   "time": "2026-12-19T13:00:00+00:00",
+   "verdict": "Validé",
+   "line": "14:00 Sevilla – Racing Santander — validé : Sevilla 1.49 (62% estimé) [Liga]",
+   "brief": "Match de foot (Liga) : Sevilla (domicile) contre Racing Santander (extérieur), le 19/12 à 14:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Sevilla 1.49, nul 4.30, Racing Santander 4.80.\nAvis du bot : validé, non retenu — Sevilla gagne, confiance moyenne, chances estimées 62%, mise conseillée 25 €.\nAtouts : Peu de risque de nul selon le marché (20%).\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 20% de risque de nul ; Cote Unibet en dessous du marché (67% implicite contre 62% estimé) ; Compositions et blessures : à vérifier avant le match (bouton « Demander à Claude »).\nForme (5 derniers matchs) : Sevilla : NNVVN (1.8 pt/match) / Racing Santander : VVVDN (2.0 pt/match)\nFace-à-face depuis 2023-24 : Aucune confrontation sur les 3 dernières saisons\nClassement : Sevilla : 5e, 26 pts / Racing Santander : 10e, 21 pts\nDomicile / extérieur : Sevilla à domicile : DVNNV / Racing Santander à l'extérieur : DDVVN\nCalendrier : Sevilla : dernier match il y a 3 j (Coupe du Roi) / Racing Santander : pas de match récent connu\nSaisons précédentes : Sevilla : 2025-26 12V-7N-19D (43 pts) · 2024-25 10V-11N-17D (41 pts) · 2023-24 10V-11N-17D (41 pts) / Racing Santander : n.d.\nButs (10 derniers) : Sevilla : 19 buts marqués, 17 encaissés / Racing Santander : 14 buts marqués, 20 encaissés\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:b857ec611e5bcede079ed808e01ddc22",
+   "sport": "foot",
+   "label": "Sassuolo – Parma",
+   "competition": "Serie A",
+   "time": "2026-12-19T14:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "15:00 Sassuolo – Parma — écarté (favori pas assez net) : favori Sassuolo 1.83 [Serie A]",
+   "brief": "Match de foot (Serie A) : Sassuolo (domicile) contre Parma (extérieur), le 19/12 à 15:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Sassuolo 1.83, nul 3.40, Parma 3.70.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.83, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:93366399c3dcfe51628430ae56bb543d",
+   "sport": "foot",
+   "label": "Bayer Leverkusen – Eintracht Frankfurt",
+   "competition": "Bundesliga",
+   "time": "2026-12-19T14:30:00+00:00",
+   "verdict": "À jouer",
+   "line": "15:30 Bayer Leverkusen – Eintracht Frankfurt — À JOUER : Bayer Leverkusen 1.40 (65% estimé) [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : Bayer Leverkusen (domicile) contre Eintracht Frankfurt (extérieur), le 19/12 à 15:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Bayer Leverkusen 1.40, nul 5.10, Eintracht Frankfurt 5.00.\nAvis du bot : à jouer — Bayer Leverkusen gagne, confiance moyenne, chances estimées 65%, mise conseillée 25 €.\nAtouts : Nette différence de forme : VVVVV contre NVNVN ; Très solide à domicile : VVDVV ; Écart de niveau : +1.0 but/match contre -0.2 ; Domine les face-à-face : 6V-0N-0D.\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 18% de risque de nul ; Cote Unibet en dessous du marché (71% implicite contre 65% estimé) ; Compositions et blessures : à vérifier avant le match (bouton « Demander à Claude »).\nForme (5 derniers matchs) : Bayer Leverkusen : VVVVV (3.0 pt/match) / Eintracht Frankfurt : NVNVN (1.8 pt/match)\nFace-à-face depuis 2023-24 : Bayer Leverkusen 6V-0N-0D · derniers : 10/2024 2-1, 03/2025 4-1, 09/2025 3-1, 01/2026 3-1\nClassement : Bayer Leverkusen : 2e, 28 pts / Eintracht Frankfurt : 6e, 20 pts\nDomicile / extérieur : Bayer Leverkusen à domicile : VVDVV / Eintracht Frankfurt à l'extérieur : DDNNN\nCalendrier : Bayer Leverkusen : dernier match il y a 5 j (Bundesliga) / Eintracht Frankfurt : pas de match récent connu\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:89ba6600a4435ce9f3105249d817181f",
+   "sport": "foot",
+   "label": "FC Augsburg – SC Paderborn 07",
+   "competition": "Bundesliga",
+   "time": "2026-12-19T14:30:00+00:00",
+   "verdict": "Validé",
+   "line": "15:30 FC Augsburg – SC Paderborn 07 — validé : FC Augsburg 1.55 (59% estimé) [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : FC Augsburg (domicile) contre SC Paderborn 07 (extérieur), le 19/12 à 15:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : FC Augsburg 1.55, nul 4.30, SC Paderborn 07 4.30.\nAvis du bot : validé, non retenu — FC Augsburg gagne, confiance moyenne, chances estimées 59%, mise conseillée 25 €.\nAtouts : Nette différence de forme : DVVVD contre NDVDD.\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 21% de risque de nul ; Cote Unibet en dessous du marché (65% implicite contre 59% estimé) ; Compositions et blessures : à vérifier avant le match (bouton « Demander à Claude »).\nForme (5 derniers matchs) : FC Augsburg : DVVVD (1.8 pt/match) / SC Paderborn 07 : NDVDD (0.8 pt/match)\nFace-à-face depuis 2023-24 : Aucune confrontation sur les 3 dernières saisons\nClassement : FC Augsburg : 9e, 18 pts / SC Paderborn 07 : 15e, 13 pts\nDomicile / extérieur : FC Augsburg à domicile : NNDVV / SC Paderborn 07 à l'extérieur : DNNDD\nCalendrier : FC Augsburg : pas de match récent connu / SC Paderborn 07 : pas de match récent connu\nSaisons précédentes : FC Augsburg : 2025-26 12V-7N-15D (43 pts) · 2024-25 11V-10N-13D (43 pts) · 2023-24 10V-9N-15D (39 pts) / SC Paderborn 07 : n.d.\nButs (10 derniers) : FC Augsburg : 22 buts marqués, 22 encaissés / SC Paderborn 07 : 17 buts marqués, 17 encaissés\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:592b678b0f51776333175cc4990ca4fd",
+   "sport": "foot",
+   "label": "Mainz – FC Cologne",
+   "competition": "Bundesliga",
+   "time": "2026-12-19T14:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "15:30 Mainz – FC Cologne — écarté (favori pas assez net) : favori Mainz 1.92 [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : Mainz (domicile) contre FC Cologne (extérieur), le 19/12 à 15:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Mainz 1.92, nul 3.60, FC Cologne 3.20.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.92, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:49b6a52e56428849ae93399bf72cae75",
+   "sport": "foot",
+   "label": "SV Elversberg – Hamburg SV",
+   "competition": "Bundesliga",
+   "time": "2026-12-19T14:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "15:30 SV Elversberg – Hamburg SV — écarté (forme insuffisante) : favori SV Elversberg 1.70 [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : SV Elversberg (domicile) contre Hamburg SV (extérieur), le 19/12 à 15:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : SV Elversberg 1.70, nul 3.80, Hamburg SV 3.90.\nAvis du bot : écarté — Forme insuffisante : DDDVV sur les 5 derniers (1.2 point par match).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:f5e520d67f4c776f3b24ba967e835d4c",
+   "sport": "foot",
+   "label": "AFC Bournemouth – Coventry City",
+   "competition": "Premier League",
+   "time": "2026-12-19T15:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:00 AFC Bournemouth – Coventry City — écarté (fatigue) : favori AFC Bournemouth 1.35 [Premier League]",
+   "brief": "Match de foot (Premier League) : AFC Bournemouth (domicile) contre Coventry City (extérieur), le 19/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : AFC Bournemouth 1.35, nul 4.70, Coventry City 6.40.\nAvis du bot : écarté — Fatigue : A joué il y a 67 h (Carabao Cup contre Liverpool).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:66284619d2539becc21eabc92bcfdc67",
+   "sport": "foot",
+   "label": "Leeds United – Fulham",
+   "competition": "Premier League",
+   "time": "2026-12-19T15:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:00 Leeds United – Fulham — écarté (risque de match nul) : favori Leeds United 1.74 [Premier League]",
+   "brief": "Match de foot (Premier League) : Leeds United (domicile) contre Fulham (extérieur), le 19/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Leeds United 1.74, nul 3.40, Fulham 4.10.\nAvis du bot : écarté — Risque de match nul : Équipes qui font souvent match nul : 30% et 50% de nuls sur leurs 10 derniers matchs.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:071f9e0e91b0a046d4ea64ceb0634310",
+   "sport": "foot",
+   "label": "Manchester City – Hull City",
+   "competition": "Premier League",
+   "time": "2026-12-19T15:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:00 Manchester City – Hull City — écarté (cote trop basse) : favori Manchester City 1.19 [Premier League]",
+   "brief": "Match de foot (Premier League) : Manchester City (domicile) contre Hull City (extérieur), le 19/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Manchester City 1.19, nul 6.10, Hull City 9.00.\nAvis du bot : écarté — Cote trop basse : Favori à 1.19 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:3e1b08cd98612c721defb58a375b1920",
+   "sport": "foot",
+   "label": "Valencia – Espanyol",
+   "competition": "Liga",
+   "time": "2026-12-19T15:15:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:15 Valencia – Espanyol — écarté (favori pas assez net) : favori Valencia 2.10 [Liga]",
+   "brief": "Match de foot (Liga) : Valencia (domicile) contre Espanyol (extérieur), le 19/12 à 16:15 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Valencia 2.10, nul 3.10, Espanyol 3.20.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.10, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:63ec986b44f57f7b3ac8236fcb1f5436",
+   "sport": "foot",
+   "label": "AC Milan – Como",
+   "competition": "Serie A",
+   "time": "2026-12-19T17:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "18:00 AC Milan – Como — écarté (favori pas assez net) : favori AC Milan 2.40 [Serie A]",
+   "brief": "Match de foot (Serie A) : AC Milan (domicile) contre Como (extérieur), le 19/12 à 18:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : AC Milan 2.40, nul 3.30, Como 2.55.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.40, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:031ed5df797e224f00ff459e454c7013",
+   "sport": "foot",
+   "label": "Osasuna – Villarreal",
+   "competition": "Liga",
+   "time": "2026-12-19T17:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "18:30 Osasuna – Villarreal — écarté (favori pas assez net) : favori Villarreal 2.10 [Liga]",
+   "brief": "Match de foot (Liga) : Osasuna (domicile) contre Villarreal (extérieur), le 19/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Osasuna 2.95, nul 3.40, Villarreal 2.10.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.10, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:6a21bda9a4928a268d1cf1c325cc4c2e",
+   "sport": "foot",
+   "label": "Liverpool – Tottenham Hotspur",
+   "competition": "Premier League",
+   "time": "2026-12-19T17:30:00+00:00",
+   "verdict": "Validé",
+   "line": "18:30 Liverpool – Tottenham Hotspur — validé : Liverpool 1.77 (51% estimé) [Premier League]",
+   "brief": "Match de foot (Premier League) : Liverpool (domicile) contre Tottenham Hotspur (extérieur), le 19/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Liverpool 1.77, nul 3.60, Tottenham Hotspur 3.70.\nAvis du bot : validé, non retenu — Liverpool gagne, confiance prudente, chances estimées 51%, mise conseillée 15 €.\nAtouts : Gros écart au classement : 4e contre 12e ; Domine les face-à-face : 4V-1N-1D.\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 24% de risque de nul ; Cote de 1.77 : favori moins net, une défaite est plausible ; Cote Unibet en dessous du marché (56% implicite contre 51% estimé).\nForme (5 derniers matchs) : Liverpool : VNVDN (1.6 pt/match) / Tottenham Hotspur : VVNND (1.6 pt/match)\nFace-à-face depuis 2023-24 : Liverpool 4V-1N-1D · derniers : 12/2024 6-3, 04/2025 5-1, 12/2025 2-1, 03/2026 1-1\nClassement : Liverpool : 4e, 26 pts / Tottenham Hotspur : 12e, 20 pts\nDomicile / extérieur : Liverpool à domicile : VDVVN / Tottenham Hotspur à l'extérieur : NVDVD\nCalendrier : Liverpool : dernier match il y a 2 j (Carabao Cup) / Tottenham Hotspur : dernier match il y a 4 j (Premier League)\nSaisons précédentes : Liverpool : 2025-26 17V-9N-12D (60 pts) · 2024-25 25V-9N-4D (84 pts) · 2023-24 24V-10N-4D (82 pts) / Tottenham Hotspur : 2025-26 10V-11N-17D (41 pts) · 2024-25 11V-5N-22D (38 pts) · 2023-24 20V-6N-12D (66 pts)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:97932228df42d4a81f22f3863058756c",
+   "sport": "foot",
+   "label": "RB Leipzig – Borussia Dortmund",
+   "competition": "Bundesliga",
+   "time": "2026-12-19T17:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "18:30 RB Leipzig – Borussia Dortmund — écarté (favori pas assez net) : favori RB Leipzig 1.92 [Bundesliga]",
+   "brief": "Match de foot (Bundesliga) : RB Leipzig (domicile) contre Borussia Dortmund (extérieur), le 19/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : RB Leipzig 1.92, nul 4.10, Borussia Dortmund 2.95.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.92, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:609b2e14389497dc5d19d823b8afba64",
+   "sport": "foot",
+   "label": "AS Roma – Juventus",
+   "competition": "Serie A",
+   "time": "2026-12-19T19:45:00+00:00",
+   "verdict": "Écarté",
+   "line": "20:45 AS Roma – Juventus — écarté (favori pas assez net) : favori AS Roma 1.85 [Serie A]",
+   "brief": "Match de foot (Serie A) : AS Roma (domicile) contre Juventus (extérieur), le 19/12 à 20:45 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : AS Roma 1.85, nul 3.40, Juventus 3.60.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.85, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:c12d606772a0fb6a8391f1fb99b89f91",
+   "sport": "foot",
+   "label": "Barcelona – Real Sociedad",
+   "competition": "Liga",
+   "time": "2026-12-19T20:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "21:00 Barcelona – Real Sociedad — écarté (cote trop basse) : favori Barcelona 1.10 [Liga]",
+   "brief": "Match de foot (Liga) : Barcelona (domicile) contre Real Sociedad (extérieur), le 19/12 à 21:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Barcelona 1.10, nul 8.40, Real Sociedad 12.00.\nAvis du bot : écarté — Cote trop basse : Favori à 1.10 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
