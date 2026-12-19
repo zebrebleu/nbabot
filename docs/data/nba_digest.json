@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:11:46.728348+00:00",
+ "generated_at": "2026-12-19T17:54:45.921878+00:00",
  "matches": [
   {
    "id": "nba:6fd275fee7cbf5509870e05b57267375",
@@ -25,8 +25,8 @@
    "label": "Chicago Bulls @ Dallas Mavericks",
    "time": "2026-12-20T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Chicago Bulls @ Dallas Mavericks — écarté (forme insuffisante) : favori Dallas Mavericks 1.44",
-   "brief": "Match NBA : Chicago Bulls (extérieur) contre Dallas Mavericks (domicile), le 20/12 à 02:00 (heure de Paris).\nCotes Unibet : Chicago Bulls 2.60, Dallas Mavericks 1.44.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Chicago Bulls @ Dallas Mavericks — écarté (forme insuffisante) : favori Dallas Mavericks 1.39",
+   "brief": "Match NBA : Chicago Bulls (extérieur) contre Dallas Mavericks (domicile), le 20/12 à 02:00 (heure de Paris).\nCotes Unibet : Chicago Bulls 2.75, Dallas Mavericks 1.39.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:8da3d43eeaf0f9bfd42607bad6dd5899",
@@ -34,8 +34,8 @@
    "label": "Los Angeles Lakers @ Denver Nuggets",
    "time": "2026-12-20T02:00:00+00:00",
    "verdict": "Écarté",
-   "line": "03:00 Los Angeles Lakers @ Denver Nuggets — écarté (l'outsider est en forme) : favori Denver Nuggets 1.43",
-   "brief": "Match NBA : Los Angeles Lakers (extérieur) contre Denver Nuggets (domicile), le 20/12 à 03:00 (heure de Paris).\nCotes Unibet : Los Angeles Lakers 2.55, Denver Nuggets 1.43.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Denver Nuggets 4-6 vs Los Angeles Lakers 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:00 Los Angeles Lakers @ Denver Nuggets — écarté (l'outsider est en forme) : favori Denver Nuggets 1.41",
+   "brief": "Match NBA : Los Angeles Lakers (extérieur) contre Denver Nuggets (domicile), le 20/12 à 03:00 (heure de Paris).\nCotes Unibet : Los Angeles Lakers 2.65, Denver Nuggets 1.41.\nAvis du bot : écarté — L'outsider est en forme : Outsider en feu, favori qui doute : Denver Nuggets 4-6 vs Los Angeles Lakers 7-3 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
