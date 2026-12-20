@@ -1,25 +1,57 @@
 {
- "created_label": "lundi 14/12 à 00:48",
+ "created_label": "vendredi 18/12 à 16:01",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.34,
+   "total": 1.31,
    "legs": [
     {
-     "event_id": "69e8360e54f526b39c6a48eb5082592d",
-     "pick": "Juventus",
-     "opponent": "Monza",
-     "pick_id": "111",
-     "opp_id": "4007",
-     "odds": 1.34,
-     "tournament": "Serie A",
-     "commence": "2026-12-14T19:45:00+00:00",
-     "time": "14/12 20:45",
-     "result": false
+     "event_id": "026080c40e97796947786400a5843ec9",
+     "pick": "Bayern Munich",
+     "opponent": "Werder Bremen",
+     "pick_id": "132",
+     "opp_id": "137",
+     "odds": 1.31,
+     "tournament": "Bundesliga",
+     "commence": "2026-12-18T19:30:00+00:00",
+     "time": "18/12 20:30",
+     "result": true
     }
    ],
-   "status": "perdu"
+   "status": "gagné"
+  },
+  {
+   "option": "Option 2 · Combiné",
+   "kind": "Combiné de 2 matchs",
+   "total": 1.83,
+   "legs": [
+    {
+     "event_id": "026080c40e97796947786400a5843ec9",
+     "pick": "Bayern Munich",
+     "opponent": "Werder Bremen",
+     "pick_id": "132",
+     "opp_id": "137",
+     "odds": 1.31,
+     "tournament": "Bundesliga",
+     "commence": "2026-12-18T19:30:00+00:00",
+     "time": "18/12 20:30",
+     "result": true
+    },
+    {
+     "event_id": "93366399c3dcfe51628430ae56bb543d",
+     "pick": "Bayer Leverkusen",
+     "opponent": "Eintracht Frankfurt",
+     "pick_id": "131",
+     "opp_id": "125",
+     "odds": 1.4,
+     "tournament": "Bundesliga",
+     "commence": "2026-12-19T14:30:00+00:00",
+     "time": "19/12 15:30",
+     "result": true
+    }
+   ],
+   "status": "gagné"
   }
  ]
 }
