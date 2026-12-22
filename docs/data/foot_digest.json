@@ -1,25 +1,4 @@
 {
- "generated_at": "2026-12-21T17:55:32.215529+00:00",
- "matches": [
-  {
-   "id": "foot:757d17128db67ba3b3eb351149229ff8",
-   "sport": "foot",
-   "label": "Athletic Club – Real Betis",
-   "competition": "Liga",
-   "time": "2026-12-21T20:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "21:00 Athletic Club – Real Betis — écarté (favori pas assez net) : favori Athletic Club 1.95 [Liga]",
-   "brief": "Match de foot (Liga) : Athletic Club (domicile) contre Real Betis (extérieur), le 21/12 à 21:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Athletic Club 1.95, nul 3.75, Real Betis 3.60.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.95, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:99bda48fd8bed04e7157ac15a1b50a9a",
-   "sport": "foot",
-   "label": "Chelsea – Aston Villa",
-   "competition": "Premier League",
-   "time": "2026-12-21T20:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "21:00 Chelsea – Aston Villa — écarté (favori pas assez net) : favori Chelsea 2.00 [Premier League]",
-   "brief": "Match de foot (Premier League) : Chelsea (domicile) contre Aston Villa (extérieur), le 21/12 à 21:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Chelsea 2.00, nul 3.80, Aston Villa 3.35.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.00, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  }
- ]
+ "generated_at": "2026-12-22T15:53:25.717841+00:00",
+ "matches": []
 }
