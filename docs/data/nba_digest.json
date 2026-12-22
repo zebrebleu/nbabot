@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:01:40.588317+00:00",
+ "generated_at": "2026-12-22T21:52:41.997207+00:00",
  "matches": [
   {
    "id": "nba:d21907eacb8c50d2d52ce084bc76c9e6",
@@ -16,8 +16,8 @@
    "label": "Detroit Pistons @ Oklahoma City Thunder",
    "time": "2026-12-23T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Detroit Pistons @ Oklahoma City Thunder — écarté (forme insuffisante) : favori Oklahoma City Thunder 1.77",
-   "brief": "Match NBA : Detroit Pistons (extérieur) contre Oklahoma City Thunder (domicile), le 23/12 à 02:00 (heure de Paris).\nCotes Unibet : Detroit Pistons 1.94, Oklahoma City Thunder 1.77.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Detroit Pistons @ Oklahoma City Thunder — écarté (la cote du favori monte) : favori Oklahoma City Thunder 1.79",
+   "brief": "Match NBA : Detroit Pistons (extérieur) contre Oklahoma City Thunder (domicile), le 23/12 à 02:00 (heure de Paris).\nCotes Unibet : Detroit Pistons 1.91, Oklahoma City Thunder 1.79.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.72 → 1.79 (+4.1%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:579feb8412bfc62b1689f8f81b86796d",
@@ -25,8 +25,8 @@
    "label": "Dallas Mavericks @ Golden State Warriors",
    "time": "2026-12-23T03:30:00+00:00",
    "verdict": "Écarté",
-   "line": "04:30 Dallas Mavericks @ Golden State Warriors — écarté (l'outsider est en forme) : favori Golden State Warriors 1.64",
-   "brief": "Match NBA : Dallas Mavericks (extérieur) contre Golden State Warriors (domicile), le 23/12 à 04:30 (heure de Paris).\nCotes Unibet : Dallas Mavericks 2.20, Golden State Warriors 1.64.\nAvis du bot : écarté — L'outsider est en forme : L'outsider est en meilleure forme : Golden State Warriors 5-5 vs Dallas Mavericks 6-4 sur les 10 derniers.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:30 Dallas Mavericks @ Golden State Warriors — écarté (la cote du favori monte) : favori Dallas Mavericks 1.75",
+   "brief": "Match NBA : Dallas Mavericks (extérieur) contre Golden State Warriors (domicile), le 23/12 à 04:30 (heure de Paris).\nCotes Unibet : Dallas Mavericks 1.75, Golden State Warriors 2.05.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Le favori a changé depuis la 1re observation (était à 2.30).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
