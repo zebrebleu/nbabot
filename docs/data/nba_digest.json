@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:42:24.269906+00:00",
+ "generated_at": "2026-12-23T21:54:07.590829+00:00",
  "matches": [
   {
    "id": "nba:27f9cdb61e3a6efa81053e42f017fbf4",
@@ -25,8 +25,8 @@
    "label": "Cleveland Cavaliers @ Washington Wizards",
    "time": "2026-12-24T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Cleveland Cavaliers @ Washington Wizards — écarté (forme insuffisante) : favori Cleveland Cavaliers 1.28",
-   "brief": "Match NBA : Cleveland Cavaliers (extérieur) contre Washington Wizards (domicile), le 24/12 à 01:00 (heure de Paris).\nCotes Unibet : Cleveland Cavaliers 1.28, Washington Wizards 3.35.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Cleveland Cavaliers @ Washington Wizards — écarté (forme insuffisante) : favori Cleveland Cavaliers 1.26",
+   "brief": "Match NBA : Cleveland Cavaliers (extérieur) contre Washington Wizards (domicile), le 24/12 à 01:00 (heure de Paris).\nCotes Unibet : Cleveland Cavaliers 1.26, Washington Wizards 3.45.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à l'extérieur (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:69f628aec5d6e8c8d01f3ed078188c6e",
@@ -53,7 +53,7 @@
    "time": "2026-12-24T00:30:00+00:00",
    "verdict": "Écarté",
    "line": "01:30 Chicago Bulls @ Miami Heat — écarté (match piège) : favori Miami Heat 1.26",
-   "brief": "Match NBA : Chicago Bulls (extérieur) contre Miami Heat (domicile), le 24/12 à 01:30 (heure de Paris).\nCotes Unibet : Chicago Bulls 3.45, Miami Heat 1.26.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre Celtics (contender) dans 43 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Chicago Bulls (extérieur) contre Miami Heat (domicile), le 24/12 à 01:30 (heure de Paris).\nCotes Unibet : Chicago Bulls 3.50, Miami Heat 1.26.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre Celtics (contender) dans 43 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:f1da6293477b9faa2c3a31ffa5fbf3f4",
@@ -97,17 +97,17 @@
    "label": "Oklahoma City Thunder @ New Orleans Pelicans",
    "time": "2026-12-24T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Oklahoma City Thunder @ New Orleans Pelicans — écarté (la cote du favori monte) : favori Oklahoma City Thunder 1.69",
-   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre New Orleans Pelicans (domicile), le 24/12 à 02:00 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 1.69, New Orleans Pelicans 2.05.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Le favori a changé depuis la 1re observation (était à 1.91).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Oklahoma City Thunder @ New Orleans Pelicans — écarté (la cote du favori monte) : favori Oklahoma City Thunder 1.71",
+   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre New Orleans Pelicans (domicile), le 24/12 à 02:00 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 1.71, New Orleans Pelicans 2.00.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Le favori a changé depuis la 1re observation (était à 1.91).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:e98182283bdfd957bebeb75f998a8bd0",
    "sport": "nba",
    "label": "Indiana Pacers @ Phoenix Suns",
    "time": "2026-12-24T02:00:00+00:00",
-   "verdict": "En attente",
-   "line": "03:00 Indiana Pacers @ Phoenix Suns — pas encore de cote Unibet",
-   "brief": "Match NBA : Indiana Pacers (extérieur) contre Phoenix Suns (domicile), le 24/12 à 03:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "verdict": "Écarté",
+   "line": "03:00 Indiana Pacers @ Phoenix Suns — écarté (la cote du favori monte) : favori Phoenix Suns 1.71",
+   "brief": "Match NBA : Indiana Pacers (extérieur) contre Phoenix Suns (domicile), le 24/12 à 03:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 2.00, Phoenix Suns 1.71.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.63 → 1.71 (+4.9%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:1331ce0cfba4f97459eee111124cdf66",
@@ -115,8 +115,8 @@
    "label": "Denver Nuggets @ Los Angeles Lakers",
    "time": "2026-12-24T03:00:00+00:00",
    "verdict": "À jouer",
-   "line": "04:00 Denver Nuggets @ Los Angeles Lakers — À JOUER : Los Angeles Lakers 1.57 (60% estimé)",
-   "brief": "Match NBA : Denver Nuggets (extérieur) contre Los Angeles Lakers (domicile), le 24/12 à 04:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 2.25, Los Angeles Lakers 1.57.\nAvis du bot : à jouer — Los Angeles Lakers gagne, confiance prudente, chances estimées 60%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 8V-2D contre 4V-6D ; Solide à domicile : 10V-3D cette saison ; A déjà battu Denver Nuggets cette saison.\nPoints de vigilance : Cote Unibet en dessous du marché (64% implicite contre 60% estimé) ; Perd souvent contre Denver Nuggets : 5-6 depuis 2023-24.\nForme récente (10 derniers matchs) : Los Angeles Lakers : 8V-2D, 5 victoires de suite, écart moyen +4.7 pts/match / Denver Nuggets : 4V-6D, 1 victoire de suite, écart moyen -0.8 pts/match\nFace-à-face depuis 2023-24 : Los Angeles Lakers 5V-6D contre Denver Nuggets / Derniers : 01/2026 V 115-107, 03/2026 D 113-120, 03/2026 V 127-125, 12/2026 V 114-106\nConfrontations cette saison : victoire 114-106\nSaisons précédentes : Los Angeles Lakers : 2025-26 53V-29D · 2024-25 50V-32D · 2023-24 48V-35D / Denver Nuggets : 2025-26 54V-28D · 2024-25 50V-32D · 2023-24 57V-25D\nBilan de la saison : Los Angeles Lakers : 23V-6D (2e NBA) · à domicile 10V-3D / Denver Nuggets : 15V-12D (13e NBA) · à l'extérieur 10V-6D\nRepos et calendrier : Los Angeles Lakers : 2 jour(s) de repos / Denver Nuggets : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:00 Denver Nuggets @ Los Angeles Lakers — À JOUER : Los Angeles Lakers 1.57 (59% estimé)",
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Los Angeles Lakers (domicile), le 24/12 à 04:00 (heure de Paris).\nCotes Unibet : Denver Nuggets 2.25, Los Angeles Lakers 1.57.\nAvis du bot : à jouer — Los Angeles Lakers gagne, confiance prudente, chances estimées 59%, mise conseillée 15 €.\nAtouts : Nette différence de forme : 8V-2D contre 4V-6D ; Solide à domicile : 10V-3D cette saison ; A déjà battu Denver Nuggets cette saison.\nPoints de vigilance : Cote Unibet en dessous du marché (64% implicite contre 59% estimé) ; Perd souvent contre Denver Nuggets : 5-6 depuis 2023-24.\nForme récente (10 derniers matchs) : Los Angeles Lakers : 8V-2D, 5 victoires de suite, écart moyen +4.7 pts/match / Denver Nuggets : 4V-6D, 1 victoire de suite, écart moyen -0.8 pts/match\nFace-à-face depuis 2023-24 : Los Angeles Lakers 5V-6D contre Denver Nuggets / Derniers : 01/2026 V 115-107, 03/2026 D 113-120, 03/2026 V 127-125, 12/2026 V 114-106\nConfrontations cette saison : victoire 114-106\nSaisons précédentes : Los Angeles Lakers : 2025-26 53V-29D · 2024-25 50V-32D · 2023-24 48V-35D / Denver Nuggets : 2025-26 54V-28D · 2024-25 50V-32D · 2023-24 57V-25D\nBilan de la saison : Los Angeles Lakers : 23V-6D (2e NBA) · à domicile 10V-3D / Denver Nuggets : 15V-12D (13e NBA) · à l'extérieur 10V-6D\nRepos et calendrier : Los Angeles Lakers : 2 jour(s) de repos / Denver Nuggets : 2 jour(s) de repos\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:7ad4333a30fe80a84de777d5dd36bf15",
@@ -133,8 +133,8 @@
    "label": "Golden State Warriors @ LA Clippers",
    "time": "2026-12-24T03:30:00+00:00",
    "verdict": "Écarté",
-   "line": "04:30 Golden State Warriors @ LA Clippers — écarté (fatigue) : favori Golden State Warriors 1.53",
-   "brief": "Match NBA : Golden State Warriors (extérieur) contre LA Clippers (domicile), le 24/12 à 04:30 (heure de Paris).\nCotes Unibet : Golden State Warriors 1.53, LA Clippers 2.35.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Mavericks).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:30 Golden State Warriors @ LA Clippers — écarté (fatigue) : favori Golden State Warriors 1.54",
+   "brief": "Match NBA : Golden State Warriors (extérieur) contre LA Clippers (domicile), le 24/12 à 04:30 (heure de Paris).\nCotes Unibet : Golden State Warriors 1.54, LA Clippers 2.35.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Mavericks).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
