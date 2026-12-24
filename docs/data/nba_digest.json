@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:56:57.878427+00:00",
+ "generated_at": "2026-12-24T23:45:19.804526+00:00",
  "matches": [
   {
    "id": "nba:a6555e8b7252dfb32f1817fc8c59ad83",
@@ -34,8 +34,8 @@
    "label": "Oklahoma City Thunder @ Minnesota Timberwolves",
    "time": "2026-12-26T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Oklahoma City Thunder @ Minnesota Timberwolves — écarté (forme insuffisante) : favori Minnesota Timberwolves 1.41",
-   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Minnesota Timberwolves (domicile), le 26/12 à 02:00 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 2.50, Minnesota Timberwolves 1.41.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Oklahoma City Thunder @ Minnesota Timberwolves — écarté (forme insuffisante) : favori Minnesota Timberwolves 1.44",
+   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Minnesota Timberwolves (domicile), le 26/12 à 02:00 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 2.40, Minnesota Timberwolves 1.44.\nAvis du bot : écarté — Forme insuffisante : 1V-4D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:85a2379bc49135f2759709e55af0c4c6",
@@ -43,8 +43,8 @@
    "label": "Denver Nuggets @ Golden State Warriors",
    "time": "2026-12-26T03:30:00+00:00",
    "verdict": "Écarté",
-   "line": "04:30 Denver Nuggets @ Golden State Warriors — écarté (trop de déplacements) : favori Denver Nuggets 1.57",
-   "brief": "Match NBA : Denver Nuggets (extérieur) contre Golden State Warriors (domicile), le 26/12 à 04:30 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.57, Golden State Warriors 2.10.\nAvis du bot : écarté — Trop de déplacements : 3e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "04:30 Denver Nuggets @ Golden State Warriors — écarté (trop de déplacements) : favori Denver Nuggets 1.56",
+   "brief": "Match NBA : Denver Nuggets (extérieur) contre Golden State Warriors (domicile), le 26/12 à 04:30 (heure de Paris).\nCotes Unibet : Denver Nuggets 1.56, Golden State Warriors 2.15.\nAvis du bot : écarté — Trop de déplacements : 3e match consécutif à l'extérieur.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
