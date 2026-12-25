@@ -1,0 +1,25 @@
+{
+ "created": "2026-12-25T15:44:22.586978+00:00",
+ "created_label": "vendredi 25/12 à 16:44",
+ "bets": [
+  {
+   "option": "Option 1 · Pari simple",
+   "kind": "Pari simple",
+   "total": 1.6,
+   "stake": 15,
+   "legs": [
+    {
+     "event_id": "a9308d139486c3c9767c76add61aada4",
+     "pick": "Brentford",
+     "opponent": "Ipswich Town",
+     "pick_id": "337",
+     "opp_id": "373",
+     "odds": 1.6,
+     "tournament": "Premier League",
+     "commence": "2026-12-26T15:00:00+00:00",
+     "time": "26/12 16:00"
+    }
+   ]
+  }
+ ]
+}

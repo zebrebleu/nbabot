@@ -1,4 +1,75 @@
 {
- "generated_at": "2026-12-24T15:42:52.019120+00:00",
- "matches": []
+ "generated_at": "2026-12-25T15:44:22.586978+00:00",
+ "matches": [
+  {
+   "id": "foot:9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+   "sport": "foot",
+   "label": "Aston Villa – Leeds United",
+   "competition": "Premier League",
+   "time": "2026-12-26T12:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "13:30 Aston Villa – Leeds United — écarté (favori pas assez net) : favori Aston Villa 2.05 [Premier League]",
+   "brief": "Match de foot (Premier League) : Aston Villa (domicile) contre Leeds United (extérieur), le 26/12 à 13:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Aston Villa 2.05, nul 3.30, Leeds United 3.10.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.05, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:7064340b123ba9c9621fc6e531258efa",
+   "sport": "foot",
+   "label": "Everton – Sunderland",
+   "competition": "Premier League",
+   "time": "2026-12-26T15:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:00 Everton – Sunderland — écarté (risque de match nul) : favori Everton 1.80 [Premier League]",
+   "brief": "Match de foot (Premier League) : Everton (domicile) contre Sunderland (extérieur), le 26/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Everton 1.80, nul 3.20, Sunderland 4.00.\nAvis du bot : écarté — Risque de match nul : Le marché donne 28% de chances au nul (cote du nul 3.50) : match trop équilibré.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:e2a2fa09d2bd02cdc67c863c701b4d39",
+   "sport": "foot",
+   "label": "Fulham – Brighton & Hove Albion",
+   "competition": "Premier League",
+   "time": "2026-12-26T15:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:00 Fulham – Brighton & Hove Albion — écarté (risque de match nul) : favori Brighton & Hove Albion 1.80 [Premier League]",
+   "brief": "Match de foot (Premier League) : Fulham (domicile) contre Brighton & Hove Albion (extérieur), le 26/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Fulham 3.80, nul 3.40, Brighton & Hove Albion 1.80.\nAvis du bot : écarté — Risque de match nul : Équipes qui font souvent match nul : 20% et 50% de nuls sur leurs 10 derniers matchs.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:a9308d139486c3c9767c76add61aada4",
+   "sport": "foot",
+   "label": "Ipswich Town – Brentford",
+   "competition": "Premier League",
+   "time": "2026-12-26T15:00:00+00:00",
+   "verdict": "À jouer",
+   "line": "16:00 Ipswich Town – Brentford — À JOUER : Brentford 1.60 (57% estimé) [Premier League]",
+   "brief": "Match de foot (Premier League) : Ipswich Town (domicile) contre Brentford (extérieur), le 26/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Ipswich Town 4.30, nul 3.90, Brentford 1.60.\nAvis du bot : à jouer — Brentford gagne, confiance prudente, chances estimées 57%, mise conseillée 15 €.\nAtouts : Nette différence de forme : VNNVD contre NDDDD ; Gros écart au classement : 6e contre 19e ; Écart de niveau : +0.6 but/match contre -1.4.\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 22% de risque de nul ; Cote de 1.60 : favori moins net, une défaite est plausible ; Cote Unibet en dessous du marché (62% implicite contre 57% estimé).\nForme (5 derniers matchs) : Brentford : VNNVD (1.6 pt/match) / Ipswich Town : NDDDD (0.2 pt/match)\nFace-à-face depuis 2023-24 : Brentford 2V-0N-0D · derniers : 10/2024 4-3, 05/2025 1-0\nClassement : Brentford : 6e, 25 pts / Ipswich Town : 19e, 12 pts\nDomicile / extérieur : Brentford à l'extérieur : NNDVV / Ipswich Town à domicile : VNDND\nCalendrier : Brentford : pas de match récent connu / Ipswich Town : dernier match il y a 6 j (Premier League)\nSaisons précédentes : Brentford : 2025-26 14V-11N-13D (53 pts) · 2024-25 16V-8N-14D (56 pts) · 2023-24 10V-9N-19D (39 pts) / Ipswich Town : 2024-25 4V-10N-24D (22 pts)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
+   "sport": "foot",
+   "label": "Tottenham Hotspur – AFC Bournemouth",
+   "competition": "Premier League",
+   "time": "2026-12-26T15:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "16:00 Tottenham Hotspur – AFC Bournemouth — écarté (favori pas assez net) : favori Tottenham Hotspur 2.10 [Premier League]",
+   "brief": "Match de foot (Premier League) : Tottenham Hotspur (domicile) contre AFC Bournemouth (extérieur), le 26/12 à 16:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Tottenham Hotspur 2.10, nul 3.40, AFC Bournemouth 2.95.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.10, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:680ffa7384c1137e4ff2049506e55af2",
+   "sport": "foot",
+   "label": "Hull City – Liverpool",
+   "competition": "Premier League",
+   "time": "2026-12-26T17:30:00+00:00",
+   "verdict": "Écarté",
+   "line": "18:30 Hull City – Liverpool — écarté (l'adversaire est en forme) : favori Liverpool 1.47 [Premier League]",
+   "brief": "Match de foot (Premier League) : Hull City (domicile) contre Liverpool (extérieur), le 26/12 à 18:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Hull City 5.50, nul 4.55, Liverpool 1.47.\nAvis du bot : écarté — L'adversaire est en forme : L'outsider est en meilleure forme : Liverpool NVDNV vs Hull City VNVVD.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  },
+  {
+   "id": "foot:ea74062cacb8d0c5b9267b578f2c63db",
+   "sport": "foot",
+   "label": "Newcastle United – Manchester City",
+   "competition": "Premier League",
+   "time": "2026-12-26T20:00:00+00:00",
+   "verdict": "Écarté",
+   "line": "21:00 Newcastle United – Manchester City — écarté (favori pas assez net) : favori Manchester City 1.81 [Premier League]",
+   "brief": "Match de foot (Premier League) : Newcastle United (domicile) contre Manchester City (extérieur), le 26/12 à 21:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Newcastle United 3.70, nul 3.90, Manchester City 1.81.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.81, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+  }
+ ]
 }
