@@ -1,23 +1,23 @@
 {
- "created": "2026-12-25T15:44:22.586978+00:00",
- "created_label": "vendredi 25/12 à 16:44",
+ "created": "2026-12-26T14:55:06.737871+00:00",
+ "created_label": "samedi 26/12 à 15:55",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.6,
-   "stake": 15,
+   "total": 1.37,
+   "stake": 25,
    "legs": [
     {
-     "event_id": "a9308d139486c3c9767c76add61aada4",
-     "pick": "Brentford",
-     "opponent": "Ipswich Town",
-     "pick_id": "337",
-     "opp_id": "373",
-     "odds": 1.6,
+     "event_id": "66cb0f1b125af7ca4659af3183762b24",
+     "pick": "Arsenal",
+     "opponent": "Crystal Palace",
+     "pick_id": "359",
+     "opp_id": "384",
+     "odds": 1.37,
      "tournament": "Premier League",
-     "commence": "2026-12-26T15:00:00+00:00",
-     "time": "26/12 16:00"
+     "commence": "2026-12-27T19:00:00+00:00",
+     "time": "27/12 20:00"
     }
    ]
   }
