@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:21:19.272432+00:00",
+ "generated_at": "2026-12-27T18:35:35.265670+00:00",
  "matches": [
   {
    "id": "nba:1d08c42d1c7e9e05aa7999caa59e843d",
@@ -8,7 +8,7 @@
    "time": "2026-12-27T20:30:00+00:00",
    "verdict": "Écarté",
    "line": "21:30 Oklahoma City Thunder @ Houston Rockets — écarté (cote trop basse) : favori Houston Rockets 1.08",
-   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Houston Rockets (domicile), le 27/12 à 21:30 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 7.90, Houston Rockets 1.08.\nAvis du bot : écarté — Cote trop basse : Favori à 1.08 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Oklahoma City Thunder (extérieur) contre Houston Rockets (domicile), le 27/12 à 21:30 (heure de Paris).\nCotes Unibet : Oklahoma City Thunder 8.00, Houston Rockets 1.08.\nAvis du bot : écarté — Cote trop basse : Favori à 1.08 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:c5c7e995033853dc33d3f59eec77f0d5",
@@ -16,17 +16,17 @@
    "label": "Washington Wizards @ Cleveland Cavaliers",
    "time": "2026-12-27T23:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Washington Wizards @ Cleveland Cavaliers — écarté (cote trop basse) : favori Cleveland Cavaliers 1.17",
-   "brief": "Match NBA : Washington Wizards (extérieur) contre Cleveland Cavaliers (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Washington Wizards 4.45, Cleveland Cavaliers 1.17.\nAvis du bot : écarté — Cote trop basse : Favori à 1.17 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "00:00 Washington Wizards @ Cleveland Cavaliers — écarté (cote trop basse) : favori Cleveland Cavaliers 1.23",
+   "brief": "Match NBA : Washington Wizards (extérieur) contre Cleveland Cavaliers (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Washington Wizards 3.75, Cleveland Cavaliers 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:6096ed1bf26268622d4bc6f3da0f0c7d",
    "sport": "nba",
    "label": "Charlotte Hornets @ Miami Heat",
    "time": "2026-12-27T23:00:00+00:00",
-   "verdict": "Écarté",
-   "line": "00:00 Charlotte Hornets @ Miami Heat — écarté (cote trop basse) : favori Miami Heat 1.23",
-   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Miami Heat (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Charlotte Hornets 3.75, Miami Heat 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "verdict": "En attente",
+   "line": "00:00 Charlotte Hornets @ Miami Heat — pas encore de cote Unibet",
+   "brief": "Match NBA : Charlotte Hornets (extérieur) contre Miami Heat (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : pas encore publiées.\nAvis du bot : écarté — Pas encore de cote Unibet : Unibet n'a pas encore ouvert les paris sur ce match..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:0bc6f06ce733090aebc162502efa0d7d",
@@ -34,8 +34,8 @@
    "label": "Brooklyn Nets @ New York Knicks",
    "time": "2026-12-27T23:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Brooklyn Nets @ New York Knicks — écarté (cote trop basse) : favori New York Knicks 1.17",
-   "brief": "Match NBA : Brooklyn Nets (extérieur) contre New York Knicks (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 4.40, New York Knicks 1.17.\nAvis du bot : écarté — Cote trop basse : Favori à 1.17 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "00:00 Brooklyn Nets @ New York Knicks — écarté (cote trop basse) : favori New York Knicks 1.21",
+   "brief": "Match NBA : Brooklyn Nets (extérieur) contre New York Knicks (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Brooklyn Nets 3.95, New York Knicks 1.21.\nAvis du bot : écarté — Cote trop basse : Favori à 1.21 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:5629844b64f516e3ac845e724ab277ff",
@@ -44,7 +44,7 @@
    "time": "2026-12-27T23:00:00+00:00",
    "verdict": "Écarté",
    "line": "00:00 Milwaukee Bucks @ Orlando Magic — écarté (blessure importante) : favori Orlando Magic 1.27",
-   "brief": "Match NBA : Milwaukee Bucks (extérieur) contre Orlando Magic (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Milwaukee Bucks 3.40, Orlando Magic 1.27.\nAvis du bot : écarté — Blessure importante : 8 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Orlando Magic absente de KEY_PLAYERS) : Jase Richardson (Day-To-Day), Kevin Porter Jr. (Day-To-Day), Franz Wagner (Out), Paolo Banchero (Out), Goga Bitadze (Out), Noah Penda (Out), Jonathan Isaac (Out), Izaiyah Nelson (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "brief": "Match NBA : Milwaukee Bucks (extérieur) contre Orlando Magic (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Milwaukee Bucks 3.45, Orlando Magic 1.27.\nAvis du bot : écarté — Blessure importante : 8 joueurs absents/incertains, seuil de 3 atteint — règle de secours (Orlando Magic absente de KEY_PLAYERS) : Jase Richardson (Out), Kevin Porter Jr. (Day-To-Day), Franz Wagner (Out), Paolo Banchero (Out), Goga Bitadze (Out), Noah Penda (Out), Jonathan Isaac (Out), Izaiyah Nelson (Out).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:c9278850beae8cad061017701480f1cd",
@@ -52,8 +52,8 @@
    "label": "Utah Jazz @ Sacramento Kings",
    "time": "2026-12-27T23:00:00+00:00",
    "verdict": "Écarté",
-   "line": "00:00 Utah Jazz @ Sacramento Kings — écarté (fatigue) : favori Utah Jazz 1.67",
-   "brief": "Match NBA : Utah Jazz (extérieur) contre Sacramento Kings (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Utah Jazz 1.67, Sacramento Kings 2.10.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Pacers).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "00:00 Utah Jazz @ Sacramento Kings — écarté (fatigue) : favori Utah Jazz 1.66",
+   "brief": "Match NBA : Utah Jazz (extérieur) contre Sacramento Kings (domicile), le 28/12 à 00:00 (heure de Paris).\nCotes Unibet : Utah Jazz 1.66, Sacramento Kings 2.10.\nAvis du bot : écarté — Fatigue : Deuxième match en 24 h, à l'extérieur. 2e match en ~24 h ET à l'extérieur (veille vs Pacers).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:c15b99332759d26013dbcfb249f371cb",
@@ -61,8 +61,8 @@
    "label": "Portland Trail Blazers @ Detroit Pistons",
    "time": "2026-12-28T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Portland Trail Blazers @ Detroit Pistons — écarté (forme insuffisante) : favori Detroit Pistons 1.61",
-   "brief": "Match NBA : Portland Trail Blazers (extérieur) contre Detroit Pistons (domicile), le 28/12 à 01:00 (heure de Paris).\nCotes Unibet : Portland Trail Blazers 2.20, Detroit Pistons 1.61.\nAvis du bot : écarté — Forme insuffisante : 2V-3D sur ses 5 derniers à domicile (3 V requises).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Portland Trail Blazers @ Detroit Pistons — écarté (la cote du favori monte) : favori Detroit Pistons 1.73",
+   "brief": "Match NBA : Portland Trail Blazers (extérieur) contre Detroit Pistons (domicile), le 28/12 à 01:00 (heure de Paris).\nCotes Unibet : Portland Trail Blazers 1.99, Detroit Pistons 1.73.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.61 → 1.73 (+7.5%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:f6dae664b09deb354075b57032fdf18c",
@@ -70,8 +70,8 @@
    "label": "Atlanta Hawks @ San Antonio Spurs",
    "time": "2026-12-28T00:00:00+00:00",
    "verdict": "Écarté",
-   "line": "01:00 Atlanta Hawks @ San Antonio Spurs — écarté (blessure importante) : favori San Antonio Spurs 1.42",
-   "brief": "Match NBA : Atlanta Hawks (extérieur) contre San Antonio Spurs (domicile), le 28/12 à 01:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 2.65, San Antonio Spurs 1.42.\nAvis du bot : écarté — Blessure importante : Franchise player Victor Wembanyama : Day-To-Day.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:00 Atlanta Hawks @ San Antonio Spurs — écarté (la cote du favori monte) : favori San Antonio Spurs 1.48",
+   "brief": "Match NBA : Atlanta Hawks (extérieur) contre San Antonio Spurs (domicile), le 28/12 à 01:00 (heure de Paris).\nCotes Unibet : Atlanta Hawks 2.50, San Antonio Spurs 1.48.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.42 → 1.48 (+4.2%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:169054107e05e46cd457492d878e90fe",
@@ -79,8 +79,8 @@
    "label": "Indiana Pacers @ Denver Nuggets",
    "time": "2026-12-28T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Indiana Pacers @ Denver Nuggets — écarté (cote trop basse) : favori Denver Nuggets 1.21",
-   "brief": "Match NBA : Indiana Pacers (extérieur) contre Denver Nuggets (domicile), le 28/12 à 02:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 3.90, Denver Nuggets 1.21.\nAvis du bot : écarté — Cote trop basse : Favori à 1.21 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Indiana Pacers @ Denver Nuggets — écarté (cote trop basse) : favori Denver Nuggets 1.20",
+   "brief": "Match NBA : Indiana Pacers (extérieur) contre Denver Nuggets (domicile), le 28/12 à 02:00 (heure de Paris).\nCotes Unibet : Indiana Pacers 4.00, Denver Nuggets 1.20.\nAvis du bot : écarté — Cote trop basse : Favori à 1.20 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:0c4be7559b2ad55500930c8d4fb66a9f",
@@ -88,8 +88,8 @@
    "label": "Minnesota Timberwolves @ Golden State Warriors",
    "time": "2026-12-28T01:30:00+00:00",
    "verdict": "Écarté",
-   "line": "02:30 Minnesota Timberwolves @ Golden State Warriors — écarté (blessure importante) : favori Minnesota Timberwolves 1.76",
-   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre Golden State Warriors (domicile), le 28/12 à 02:30 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.76, Golden State Warriors 1.95.\nAvis du bot : écarté — Blessure importante : Franchise player Anthony Edwards : Out.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:30 Minnesota Timberwolves @ Golden State Warriors — écarté (blessure importante) : favori Minnesota Timberwolves 1.78",
+   "brief": "Match NBA : Minnesota Timberwolves (extérieur) contre Golden State Warriors (domicile), le 28/12 à 02:30 (heure de Paris).\nCotes Unibet : Minnesota Timberwolves 1.78, Golden State Warriors 1.93.\nAvis du bot : écarté — Blessure importante : Franchise player Anthony Edwards : Out.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:905903cb978f25e3d19378be9f4d166a",
