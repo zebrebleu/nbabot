@@ -1,0 +1,25 @@
+{
+ "created": "2026-12-29T16:32:48.312417+00:00",
+ "created_label": "mardi 29/12 à 17:32",
+ "bets": [
+  {
+   "option": "Option 1 · Pari simple",
+   "kind": "Pari simple",
+   "total": 1.58,
+   "stake": 25,
+   "legs": [
+    {
+     "event_id": "9c2249676e25040a6e28e430b8067ed3",
+     "pick": "Chelsea",
+     "opponent": "Ipswich Town",
+     "pick_id": "363",
+     "opp_id": "373",
+     "odds": 1.58,
+     "tournament": "Premier League",
+     "commence": "2026-12-30T20:15:00+00:00",
+     "time": "30/12 21:15"
+    }
+   ]
+  }
+ ]
+}
