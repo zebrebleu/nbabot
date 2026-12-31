@@ -1,75 +1,15 @@
 {
- "generated_at": "2026-12-30T16:06:36.887657+00:00",
+ "generated_at": "2026-12-31T16:25:58.703649+00:00",
  "matches": [
   {
-   "id": "foot:59173e89b34c91bdb63264dfe7bc8d44",
+   "id": "foot:13207f9928ae7f8b9c7649a7cd22d9db",
    "sport": "foot",
-   "label": "Coventry City – Brentford",
+   "label": "Leeds United – Everton",
    "competition": "Premier League",
-   "time": "2026-12-30T19:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "20:30 Coventry City – Brentford — écarté (forme insuffisante) : favori Brentford 1.67 [Premier League]",
-   "brief": "Match de foot (Premier League) : Coventry City (domicile) contre Brentford (extérieur), le 30/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Coventry City 4.20, nul 3.80, Brentford 1.67.\nAvis du bot : écarté — Forme insuffisante : NNVDN sur les 5 derniers (1.2 point par match).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:614e16c3fea8e90c03ccb61f5f66eea7",
-   "sport": "foot",
-   "label": "Crystal Palace – AFC Bournemouth",
-   "competition": "Premier League",
-   "time": "2026-12-30T19:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "20:30 Crystal Palace – AFC Bournemouth — écarté (favori pas assez net) : favori AFC Bournemouth 1.94 [Premier League]",
-   "brief": "Match de foot (Premier League) : Crystal Palace (domicile) contre AFC Bournemouth (extérieur), le 30/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Crystal Palace 3.40, nul 3.40, AFC Bournemouth 1.94.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.94, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:dd26c58d8d16d61459d2f466db206ed5",
-   "sport": "foot",
-   "label": "Fulham – Arsenal",
-   "competition": "Premier League",
-   "time": "2026-12-30T19:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "20:30 Fulham – Arsenal — écarté (risque de match nul) : favori Arsenal 1.51 [Premier League]",
-   "brief": "Match de foot (Premier League) : Fulham (domicile) contre Arsenal (extérieur), le 30/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Fulham 6.50, nul 4.20, Arsenal 1.51.\nAvis du bot : écarté — Risque de match nul : Équipes qui font souvent match nul : 50% et 50% de nuls sur leurs 10 derniers matchs.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:f75d58e41afc77de7f5e1fbf892a579d",
-   "sport": "foot",
-   "label": "Manchester United – Sunderland",
-   "competition": "Premier League",
-   "time": "2026-12-30T19:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "20:30 Manchester United – Sunderland — écarté (forme insuffisante) : favori Manchester United 1.49 [Premier League]",
-   "brief": "Match de foot (Premier League) : Manchester United (domicile) contre Sunderland (extérieur), le 30/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Manchester United 1.49, nul 4.10, Sunderland 5.40.\nAvis du bot : écarté — Forme insuffisante : DVDDV sur les 5 derniers (1.2 point par match).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:7173e037440dfe4d2677523af25d7a9c",
-   "sport": "foot",
-   "label": "Newcastle United – Nottingham Forest",
-   "competition": "Premier League",
-   "time": "2026-12-30T19:30:00+00:00",
-   "verdict": "Écarté",
-   "line": "20:30 Newcastle United – Nottingham Forest — écarté (favori pas assez net) : favori Newcastle United 1.92 [Premier League]",
-   "brief": "Match de foot (Premier League) : Newcastle United (domicile) contre Nottingham Forest (extérieur), le 30/12 à 20:30 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Newcastle United 1.92, nul 3.40, Nottingham Forest 3.50.\nAvis du bot : écarté — Favori pas assez net : Cote de 1.92, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:3a22512dccf13c475e6592e80fc898e3",
-   "sport": "foot",
-   "label": "Aston Villa – Liverpool",
-   "competition": "Premier League",
-   "time": "2026-12-30T20:15:00+00:00",
-   "verdict": "Écarté",
-   "line": "21:15 Aston Villa – Liverpool — écarté (favori pas assez net) : favori Aston Villa 2.45 [Premier League]",
-   "brief": "Match de foot (Premier League) : Aston Villa (domicile) contre Liverpool (extérieur), le 30/12 à 21:15 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Aston Villa 2.45, nul 3.80, Liverpool 2.60.\nAvis du bot : écarté — Favori pas assez net : Cote de 2.45, au-dessus de la limite de 1.80..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
-  },
-  {
-   "id": "foot:9c2249676e25040a6e28e430b8067ed3",
-   "sport": "foot",
-   "label": "Ipswich Town – Chelsea",
-   "competition": "Premier League",
-   "time": "2026-12-30T20:15:00+00:00",
+   "time": "2027-01-01T20:00:00+00:00",
    "verdict": "À jouer",
-   "line": "21:15 Ipswich Town – Chelsea — À JOUER : Chelsea 1.61 (57% estimé) [Premier League]",
-   "brief": "Match de foot (Premier League) : Ipswich Town (domicile) contre Chelsea (extérieur), le 30/12 à 21:15 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Ipswich Town 4.70, nul 3.80, Chelsea 1.61.\nAvis du bot : à jouer — Chelsea gagne, confiance prudente, chances estimées 57%, mise conseillée 15 €.\nAtouts : Nette différence de forme : VVNDV contre DDDDN ; Gros écart au classement : 8e contre 20e ; Écart de niveau : -0.1 but/match contre -1.3.\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 24% de risque de nul ; Cote de 1.61 : favori moins net, une défaite est plausible ; Cote Unibet en dessous du marché (62% implicite contre 57% estimé).\nForme (5 derniers matchs) : Chelsea : VVNDV (2.0 pt/match) / Ipswich Town : DDDDN (0.2 pt/match)\nFace-à-face depuis 2023-24 : Chelsea 0V-1N-1D · derniers : 12/2024 0-2, 04/2025 2-2\nClassement : Chelsea : 8e, 26 pts / Ipswich Town : 20e, 13 pts\nDomicile / extérieur : Chelsea à l'extérieur : VDDNV / Ipswich Town à domicile : NDNDN\nCalendrier : Chelsea : dernier match il y a 3 j (Premier League) · prochain : Premier League le 03/01 / Ipswich Town : dernier match il y a 4 j (Premier League) · prochain : Premier League le 02/01\nSaisons précédentes : Chelsea : 2025-26 14V-10N-14D (52 pts) · 2024-25 20V-9N-9D (69 pts) · 2023-24 18V-9N-11D (63 pts) / Ipswich Town : 2024-25 4V-10N-24D (22 pts)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "21:00 Leeds United – Everton — À JOUER : Leeds United 1.78 (52% estimé) [Premier League]",
+   "brief": "Match de foot (Premier League) : Leeds United (domicile) contre Everton (extérieur), le 01/01 à 21:00 (heure de Paris). Pari étudié : victoire du favori (le nul fait perdre).\nCotes Unibet (1N2) : Leeds United 1.78, nul 3.50, Everton 4.40.\nAvis du bot : à jouer — Leeds United gagne, confiance prudente, chances estimées 52%, mise conseillée 15 €.\nAtouts : Nette différence de forme : VNVDV contre NDDDN ; Très solide à domicile : NVVVV ; Gros écart au classement : 5e contre 14e ; Écart de niveau : +1.0 but/match contre -0.6.\nPoints de vigilance : Au foot, le nul fait perdre ce pari : environ 27% de risque de nul ; Cote de 1.78 : favori moins net, une défaite est plausible ; Cote Unibet en dessous du marché (56% implicite contre 52% estimé).\nForme (5 derniers matchs) : Leeds United : VNVDV (2.0 pt/match) / Everton : NDDDN (0.4 pt/match)\nFace-à-face depuis 2023-24 : Leeds United 1V-1N-0D · derniers : 08/2025 1-0, 01/2026 1-1\nClassement : Leeds United : 5e, 30 pts / Everton : 14e, 19 pts\nDomicile / extérieur : Leeds United à domicile : NVVVV / Everton à l'extérieur : VDDDD\nCalendrier : Leeds United : dernier match il y a 3 j (Premier League) / Everton : dernier match il y a 2 j (Premier League)\nSaisons précédentes : Leeds United : 2025-26 11V-14N-13D (47 pts) / Everton : 2025-26 13V-10N-15D (49 pts) · 2024-25 11V-15N-12D (48 pts) · 2023-24 13V-9N-16D (48 pts)\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }

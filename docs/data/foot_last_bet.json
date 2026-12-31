@@ -1,25 +1,25 @@
 {
- "created_label": "dimanche 27/12 à 16:21",
+ "created_label": "mercredi 30/12 à 17:06",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.37,
+   "total": 1.61,
    "legs": [
     {
-     "event_id": "66cb0f1b125af7ca4659af3183762b24",
-     "pick": "Arsenal",
-     "opponent": "Crystal Palace",
-     "pick_id": "359",
-     "opp_id": "384",
-     "odds": 1.37,
+     "event_id": "9c2249676e25040a6e28e430b8067ed3",
+     "pick": "Chelsea",
+     "opponent": "Ipswich Town",
+     "pick_id": "363",
+     "opp_id": "373",
+     "odds": 1.61,
      "tournament": "Premier League",
-     "commence": "2026-12-27T19:00:00+00:00",
-     "time": "27/12 20:00",
-     "result": false
+     "commence": "2026-12-30T20:15:00+00:00",
+     "time": "30/12 21:15",
+     "result": true
     }
    ],
-   "status": "perdu"
+   "status": "gagné"
   }
  ]
 }
