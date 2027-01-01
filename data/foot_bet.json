@@ -1,23 +1,23 @@
 {
- "created": "2026-12-31T16:25:58.703649+00:00",
- "created_label": "jeudi 31/12 à 17:25",
+ "created": "2027-01-01T16:42:41.978406+00:00",
+ "created_label": "vendredi 01/01 à 17:42",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.78,
+   "total": 1.74,
    "stake": 15,
    "legs": [
     {
-     "event_id": "13207f9928ae7f8b9c7649a7cd22d9db",
-     "pick": "Leeds United",
-     "opponent": "Everton",
-     "pick_id": "357",
-     "opp_id": "368",
-     "odds": 1.78,
+     "event_id": "463e4b62d1ce56e5db8c960ad4543782",
+     "pick": "Brighton & Hove Albion",
+     "opponent": "Manchester United",
+     "pick_id": "331",
+     "opp_id": "360",
+     "odds": 1.74,
      "tournament": "Premier League",
-     "commence": "2027-01-01T20:00:00+00:00",
-     "time": "01/01 21:00"
+     "commence": "2027-01-02T12:30:00+00:00",
+     "time": "02/01 13:30"
     }
    ]
   }

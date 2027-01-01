@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-31T22:37:13.895561+00:00",
+ "generated_at": "2027-01-01T16:42:36.160651+00:00",
  "espn_matches": {
-  "atp": 24824,
-  "wta": 12818
+  "atp": 18692,
+  "wta": 9910
  },
  "rankings": {
-  "atp": 150,
-  "wta": 150
+  "atp": 0,
+  "wta": 0
  },
  "tournaments": [],
  "years": [
+  2027,
   2026,
   2025,
-  2024,
-  2023
+  2024
  ],
  "ranking_match": {
   "atp": {
-   "rattachés": 150,
+   "rattachés": 0,
    "méthode": "identifiants"
   },
   "wta": {
-   "rattachés": 150,
+   "rattachés": 0,
    "méthode": "identifiants"
   }
  },
@@ -43,60 +43,30 @@
      ]
     }
    ],
-   "classement": [
-    {
-     "rang": 1,
-     "ids": [
-      "2375"
-     ],
-     "ref": "http://sports.core.api.espn.com/v2/sports/tennis/athletes/2375?lang=en&region=us"
-    },
-    {
-     "rang": 2,
-     "ids": [
-      "3623"
-     ],
-     "ref": "http://sports.core.api.espn.com/v2/sports/tennis/athletes/3623?lang=en&region=us"
-    }
-   ]
+   "classement": []
   },
   "wta": {
    "joueurs": [
     {
-     "nom": "Lizette Cabrera",
+     "nom": "Maddison Inglis",
      "ids": [
-      "384df492-3336-3896-2299-c1f4a944d0ef",
-      "440"
+      "04d55b64-8a4d-3bae-a476-adaa67d3bf56",
+      "2584"
      ]
     },
     {
-     "nom": "Rebecca Sramkova",
+     "nom": "Aliaksandra Sasnovich",
      "ids": [
-      "2738",
-      "e2b78319-b985-971c-f976-2878158e78db"
+      "1809",
+      "bceac310-4fcb-4ff3-30e4-65051f10b826"
      ]
     }
    ],
-   "classement": [
-    {
-     "rang": 1,
-     "ids": [
-      "3126"
-     ],
-     "ref": "http://sports.core.api.espn.com/v2/sports/tennis/athletes/3126?lang=en&region=us"
-    },
-    {
-     "rang": 2,
-     "ids": [
-      "9820"
-     ],
-     "ref": "http://sports.core.api.espn.com/v2/sports/tennis/athletes/9820?lang=en&region=us"
-    }
-   ]
+   "classement": []
   }
  },
- "players": 2109,
- "ranked_players": 300,
+ "players": 1871,
+ "ranked_players": 0,
  "odds_events": 0,
  "upcoming_matches": 0,
  "unmatched_names": []
