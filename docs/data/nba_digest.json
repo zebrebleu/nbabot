@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:42:33.702537+00:00",
+ "generated_at": "2027-01-01T21:01:08.995968+00:00",
  "matches": [
   {
    "id": "nba:6aaf2faa33b42f9639075b084d480ddb",
@@ -7,8 +7,8 @@
    "label": "San Antonio Spurs @ Washington Wizards",
    "time": "2027-01-01T22:00:00+00:00",
    "verdict": "Écarté",
-   "line": "23:00 San Antonio Spurs @ Washington Wizards — écarté (cote trop basse) : favori San Antonio Spurs 1.14",
-   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Washington Wizards (domicile), le 01/01 à 23:00 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.14, Washington Wizards 5.00.\nAvis du bot : écarté — Cote trop basse : Favori à 1.14 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "23:00 San Antonio Spurs @ Washington Wizards — écarté (cote trop basse) : favori San Antonio Spurs 1.16",
+   "brief": "Match NBA : San Antonio Spurs (extérieur) contre Washington Wizards (domicile), le 01/01 à 23:00 (heure de Paris).\nCotes Unibet : San Antonio Spurs 1.16, Washington Wizards 4.55.\nAvis du bot : écarté — Cote trop basse : Favori à 1.16 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:fd7f1e2627194d4c3aac56e52b2313f2",
@@ -25,8 +25,8 @@
    "label": "LA Clippers @ Toronto Raptors",
    "time": "2027-01-02T00:30:00+00:00",
    "verdict": "Écarté",
-   "line": "01:30 LA Clippers @ Toronto Raptors — écarté (cote trop basse) : favori Toronto Raptors 1.23",
-   "brief": "Match NBA : LA Clippers (extérieur) contre Toronto Raptors (domicile), le 02/01 à 01:30 (heure de Paris).\nCotes Unibet : LA Clippers 3.70, Toronto Raptors 1.23.\nAvis du bot : écarté — Cote trop basse : Favori à 1.23 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "01:30 LA Clippers @ Toronto Raptors — écarté (match piège) : favori Toronto Raptors 1.25",
+   "brief": "Match NBA : LA Clippers (extérieur) contre Toronto Raptors (domicile), le 02/01 à 01:30 (heure de Paris).\nCotes Unibet : LA Clippers 3.60, Toronto Raptors 1.25.\nAvis du bot : écarté — Match piège : Le favori a un gros choc juste après et risque de se ménager. Choc contre Lakers (contender) dans 48 h.\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:8e77ce35933c6111ecd32e5cfd7bf93f",
@@ -34,8 +34,8 @@
    "label": "Philadelphia 76ers @ Milwaukee Bucks",
    "time": "2027-01-02T01:00:00+00:00",
    "verdict": "Écarté",
-   "line": "02:00 Philadelphia 76ers @ Milwaukee Bucks — écarté (cote trop basse) : favori Philadelphia 76ers 1.12",
-   "brief": "Match NBA : Philadelphia 76ers (extérieur) contre Milwaukee Bucks (domicile), le 02/01 à 02:00 (heure de Paris).\nCotes Unibet : Philadelphia 76ers 1.12, Milwaukee Bucks 5.30.\nAvis du bot : écarté — Cote trop basse : Favori à 1.12 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "02:00 Philadelphia 76ers @ Milwaukee Bucks — écarté (cote trop basse) : favori Philadelphia 76ers 1.16",
+   "brief": "Match NBA : Philadelphia 76ers (extérieur) contre Milwaukee Bucks (domicile), le 02/01 à 02:00 (heure de Paris).\nCotes Unibet : Philadelphia 76ers 1.16, Milwaukee Bucks 4.60.\nAvis du bot : écarté — Cote trop basse : Favori à 1.16 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   },
   {
    "id": "nba:73848306120bddb1683f27c1ce84357a",
@@ -52,8 +52,8 @@
    "label": "Boston Celtics @ Utah Jazz",
    "time": "2027-01-02T02:30:00+00:00",
    "verdict": "Écarté",
-   "line": "03:30 Boston Celtics @ Utah Jazz — écarté (cote trop basse) : favori Boston Celtics 1.24",
-   "brief": "Match NBA : Boston Celtics (extérieur) contre Utah Jazz (domicile), le 02/01 à 03:30 (heure de Paris).\nCotes Unibet : Boston Celtics 1.24, Utah Jazz 3.70.\nAvis du bot : écarté — Cote trop basse : Favori à 1.24 : le gain serait trop faible pour le risque..\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
+   "line": "03:30 Boston Celtics @ Utah Jazz — écarté (la cote du favori monte) : favori Boston Celtics 1.33",
+   "brief": "Match NBA : Boston Celtics (extérieur) contre Utah Jazz (domicile), le 02/01 à 03:30 (heure de Paris).\nCotes Unibet : Boston Celtics 1.33, Utah Jazz 3.05.\nAvis du bot : écarté — La cote du favori monte : Le marché commence à douter. Hausse anormale de la cote du favori : 1.24 → 1.33 (+7.3%).\nAnalyse complète sur mon site : https://zebrebleu.github.io/nbabot/"
   }
  ]
 }
