@@ -1,21 +1,21 @@
 {
- "created_label": "mercredi 30/12 à 17:06",
+ "created_label": "vendredi 01/01 à 17:42",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.61,
+   "total": 1.74,
    "legs": [
     {
-     "event_id": "9c2249676e25040a6e28e430b8067ed3",
-     "pick": "Chelsea",
-     "opponent": "Ipswich Town",
-     "pick_id": "363",
-     "opp_id": "373",
-     "odds": 1.61,
+     "event_id": "463e4b62d1ce56e5db8c960ad4543782",
+     "pick": "Brighton & Hove Albion",
+     "opponent": "Manchester United",
+     "pick_id": "331",
+     "opp_id": "360",
+     "odds": 1.74,
      "tournament": "Premier League",
-     "commence": "2026-12-30T20:15:00+00:00",
-     "time": "30/12 21:15",
+     "commence": "2027-01-02T12:30:00+00:00",
+     "time": "02/01 13:30",
      "result": true
     }
    ],

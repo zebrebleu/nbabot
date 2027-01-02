@@ -1,23 +1,23 @@
 {
- "created": "2027-01-01T16:42:41.978406+00:00",
- "created_label": "vendredi 01/01 à 17:42",
+ "created": "2027-01-02T15:20:40.883950+00:00",
+ "created_label": "samedi 02/01 à 16:20",
  "bets": [
   {
    "option": "Option 1 · Pari simple",
    "kind": "Pari simple",
-   "total": 1.74,
-   "stake": 15,
+   "total": 1.6,
+   "stake": 25,
    "legs": [
     {
-     "event_id": "463e4b62d1ce56e5db8c960ad4543782",
-     "pick": "Brighton & Hove Albion",
-     "opponent": "Manchester United",
-     "pick_id": "331",
-     "opp_id": "360",
-     "odds": 1.74,
-     "tournament": "Premier League",
-     "commence": "2027-01-02T12:30:00+00:00",
-     "time": "02/01 13:30"
+     "event_id": "8f6ffa84b862696e58ac925c172d29dc",
+     "pick": "Lorient",
+     "opponent": "AJ Auxerre",
+     "pick_id": "273",
+     "opp_id": "172",
+     "odds": 1.6,
+     "tournament": "Ligue 1",
+     "commence": "2027-01-02T20:00:00+00:00",
+     "time": "02/01 21:00"
     }
    ]
   }

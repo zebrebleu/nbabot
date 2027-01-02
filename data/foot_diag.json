@@ -1,29 +1,29 @@
 {
- "generated_at": "2027-01-01T16:42:41.978406+00:00",
+ "generated_at": "2027-01-02T15:20:40.883950+00:00",
  "leagues": {
   "Ligue 1": {
-   "matchs_espn": 5,
+   "matchs_espn": 9,
    "cotes": 18,
-   "rapprochés": 5,
+   "rapprochés": 9,
    "matchs_lus_sur_10_jours": 9
   },
   "Liga": {
-   "matchs_espn": 4,
-   "cotes": 20,
-   "rapprochés": 4,
+   "matchs_espn": 7,
+   "cotes": 19,
+   "rapprochés": 7,
    "matchs_lus_sur_10_jours": 10
   },
   "Premier League": {
-   "matchs_espn": 8,
-   "cotes": 20,
-   "rapprochés": 8,
-   "matchs_lus_sur_10_jours": 28
+   "matchs_espn": 3,
+   "cotes": 19,
+   "rapprochés": 3,
+   "matchs_lus_sur_10_jours": 29
   },
   "Serie A": {
-   "matchs_espn": 5,
-   "cotes": 20,
-   "rapprochés": 5,
-   "matchs_lus_sur_10_jours": 13
+   "matchs_espn": 7,
+   "cotes": 19,
+   "rapprochés": 7,
+   "matchs_lus_sur_10_jours": 18
   },
   "Bundesliga": {
    "matchs_espn": 0,
@@ -34,39 +34,39 @@
  },
  "credits_used": 4,
  "unmatched": [],
- "matches": 22,
- "equipes_avec_resultats": 44,
- "equipes_avec_historique": 41,
+ "matches": 26,
+ "equipes_avec_resultats": 52,
+ "equipes_avec_historique": 47,
  "espn_brut": {
   "uefa.champions (jour par jour)": 0,
   "uefa.europa (jour par jour)": 0,
   "uefa.europa.conf (jour par jour)": 0,
   "fra.coupe_de_france (jour par jour)": 0,
-  "esp.copa_del_rey (jour par jour)": 1,
+  "esp.copa_del_rey (jour par jour)": 4,
   "eng.fa (jour par jour)": 0,
   "eng.league_cup (jour par jour)": 0,
   "ita.coppa_italia (jour par jour)": 0,
   "ger.dfb_pokal (jour par jour)": 0,
   "fra.1 (jour par jour)": 9,
   "esp.1 (jour par jour)": 10,
-  "eng.1 (jour par jour)": 28,
-  "ita.1 (jour par jour)": 13,
+  "eng.1 (jour par jour)": 29,
+  "ita.1 (jour par jour)": 18,
   "ger.1 (jour par jour)": 0
  },
  "erreurs": [
-  "uefa.champions plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261227-20270105",
-  "uefa.europa plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261227-20270105",
-  "uefa.europa.conf plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261227-20270105",
-  "fra.coupe_de_france plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard?dates=20261227-20270105",
-  "esp.copa_del_rey plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard?dates=20261227-20270105",
-  "eng.fa plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard?dates=20261227-20270105",
-  "eng.league_cup plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard?dates=20261227-20270105",
-  "ita.coppa_italia plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/scoreboard?dates=20261227-20270105",
-  "ger.dfb_pokal plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard?dates=20261227-20270105",
-  "fra.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261227-20270105",
-  "esp.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261227-20270105",
-  "eng.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227-20270105",
-  "ita.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261227-20270105",
-  "ger.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261227-20270105"
+  "uefa.champions plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261228-20270106",
+  "uefa.europa plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261228-20270106",
+  "uefa.europa.conf plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261228-20270106",
+  "fra.coupe_de_france plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.coupe_de_france/scoreboard?dates=20261228-20270106",
+  "esp.copa_del_rey plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.copa_del_rey/scoreboard?dates=20261228-20270106",
+  "eng.fa plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.fa/scoreboard?dates=20261228-20270106",
+  "eng.league_cup plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.league_cup/scoreboard?dates=20261228-20270106",
+  "ita.coppa_italia plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.coppa_italia/scoreboard?dates=20261228-20270106",
+  "ger.dfb_pokal plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard?dates=20261228-20270106",
+  "fra.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261228-20270106",
+  "esp.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261228-20270106",
+  "eng.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261228-20270106",
+  "ita.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261228-20270106",
+  "ger.1 plage : HTTPError 400 Client Error: Bad Request for url: https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261228-20270106"
  ]
 }
